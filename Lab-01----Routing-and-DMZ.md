@@ -3,4 +3,4 @@ Setting up RW01:
 2) log into this machine using default credentials U:(champuser) P:(Ch@mpl@1n!21)
 3) make a new user _adduser (yourname)_ and add a new (password)
 4) in the top right, click the network button, edit network connections, wired connection 1  
- - IPv4 settings: Address - 10.0.17.20 | Netmask - 24 | Gateway - 10.0.17.2 | DNS 10.0.17.2
+  - IPv4 settings: Address - 10.0.17.20 | Netmask - 24 | Gateway - 10.0.17.2 | DNS 10.0.17.2
