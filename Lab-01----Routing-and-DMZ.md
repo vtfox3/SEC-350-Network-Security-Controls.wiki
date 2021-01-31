@@ -61,3 +61,5 @@ passwd james
 usermod -aG wheel james
 ``` 
 4) Set IP information using NMTUI
+- IPv4 address is that of the web01 DMZ address (172.16.50.3/29)
+- Gateway and DNS are that of the DMZ interface on fw01 (172.16.50.2) for devices within the DMZ
