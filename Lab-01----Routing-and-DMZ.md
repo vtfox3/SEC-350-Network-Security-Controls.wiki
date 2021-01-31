@@ -110,3 +110,8 @@ firewall-cmd --zone=public --add-port=514/tcp --permanent
 firewall-cmd --zone=public --add-port=514/udp --permanent
 ```
 - traverse to /etc/rsyslog.conf file and uncomment the lines below "# provides udp syslog reception" and "# provides tcp syslog reception"
+- Save and exit file
+To check if rsyslog is listening:
+```
+sudo netstat -tupan | grep 514
+```
