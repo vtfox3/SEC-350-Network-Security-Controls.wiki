@@ -60,3 +60,4 @@ passwd james
 (password)
 usermod -aG wheel james
 ``` 
+4) Set IP information using NMTUI
