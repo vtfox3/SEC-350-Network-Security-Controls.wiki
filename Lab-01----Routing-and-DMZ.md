@@ -87,8 +87,20 @@ save
 - Using NMTUI configure hostname 
 - In NMTUI set IPv4 address to 172.16.50.5/29 and DNS + DHCP address to 172.16.50.2
 
+## Configure httpd on web01:
+```
+sudo yum install httpd -y
+systemctl start httpd
+```
+On web01 ensure that var/www/html/index.html exists
+
+## Configure firewall on web01
+```
+firewall-cmd --state
+firewall-cmd --zone=public --add-port=443/tcp --permanent
+firewall-cmd --zone=public --add-port=80/tcp --permanent
+```
 ## httpd on web01 from rw01
 On rw01:
 - edit connections --> wired connection 1 --> ipv4 settings --> routes
 - address: 172.16.50.0 (allows for anything on the DMZ network) netmask: 255.255.255.248 gateway: 10.0.17.120 (wan ip)  
-**On web01 ensure httpd is installed and that var/www/html/index.html exists**
