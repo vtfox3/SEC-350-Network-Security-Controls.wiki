@@ -109,3 +109,4 @@ On rw01:
 firewall-cmd --zone=public --add-port=514/tcp --permanent
 firewall-cmd --zone=public --add-port=514/udp --permanent
 ```
+- traverse to /etc/rsyslog.conf file and uncomment the lines below "# provides udp syslog reception" and "# provides tcp syslog reception"
