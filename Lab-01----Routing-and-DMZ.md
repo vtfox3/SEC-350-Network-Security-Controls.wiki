@@ -129,3 +129,4 @@ notice=syslog priority
 
 Test from web01 to log01:
 - WEB01: ``` sudo systemctl restart rsyslog ```
+``` logger -t test TestFromWeb01James ```
