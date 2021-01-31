@@ -128,5 +128,6 @@ notice=syslog priority
 172.16.50.5=Remote Syslog Server  
 
 Test from web01 to log01:
-- WEB01: ``` sudo systemctl restart rsyslog ```
-``` logger -t test TestFromWeb01James ```
+- WEB01: ``` sudo systemctl restart rsyslog ```  
+``` logger -t test TestFromWeb01James ```   
+- LOG01 ``` sudo tail /var/log/messages ```
