@@ -121,3 +121,8 @@ within this file:
 ```
 user.notice @172.16.50.5
 ```
+The meaning of the line above: 
+user=syslog facility  
+notice=syslog priority  
+@=UDP, @@ means TCP, so we are only going to send UDP  
+172.16.50.5=Remote Syslog Server  
