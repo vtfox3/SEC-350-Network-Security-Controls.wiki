@@ -21,7 +21,7 @@ exit
 3) Setting eth0 address:
 
 ```
-configure
+[from configure]
 delete interfaces ethernet eth0 address dhcp
 set interfaces ethernet eth0 address [address]/[netmask]
 commit
