@@ -90,5 +90,5 @@ save
 ## httpd on web01 from rw01
 On rw01:
 - edit connections --> wired connection 1 --> ipv4 settings --> routes
-- address: 172.16.50.0 (allows for anything on the DMZ network) netmask: 255.255.255.248 gateway: 10.0.17.120 (wan ip)
+- address: 172.16.50.0 (allows for anything on the DMZ network) netmask: 255.255.255.248 gateway: 10.0.17.120 (wan ip)  
 **On web01 ensure httpd is installed and that var/www/html/index.html exists**
