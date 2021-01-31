@@ -18,7 +18,7 @@ commit
 save
 exit
 ```
-3) Setting eth0 address:
+3) Setting eth0 address: (Do this for eth1 and eth2, no need to delete interface dhcp for all of them as dhcp is only attached to eth0)
 
 ```
 configure
@@ -27,7 +27,7 @@ set interfaces ethernet eth0 address [address]/[netmask]
 commit
 save
 ```
-4) Set a description of that interface
+4) Set a description of that interface (do this for all interfaces)
 
 ```
 configure
