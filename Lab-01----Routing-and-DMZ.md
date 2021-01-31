@@ -36,3 +36,13 @@ commit
 save
 exit
 ```
+5) Set default gateway and DNS server to SEC-350-Gateway Firewall (10.0.17.2), points WAN interface to the internet
+
+```
+configure
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system-name-server 10.0.17.2
+commit
+save
+```
+Try pinging Google.com
