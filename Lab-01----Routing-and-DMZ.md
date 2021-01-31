@@ -21,7 +21,7 @@ exit
 3) Setting eth0 address:
 
 ```
-[from configure]
+configure
 delete interfaces ethernet eth0 address dhcp
 set interfaces ethernet eth0 address [address]/[netmask]
 commit
@@ -30,7 +30,7 @@ save
 4) Set a description of that interface
 
 ```
-[from configure]
+configure
 set interfaces ethernet eth0 description SEC350-WAN
 commit
 save
