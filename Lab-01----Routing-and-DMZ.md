@@ -86,3 +86,8 @@ save
 - Ensure log01 network adapter is on DMZ network
 - Using NMTUI configure hostname 
 - In NMTUI set IPv4 address to 172.16.50.5/29 and DNS + DHCP address to 172.16.50.2
+
+## httpd on web01 from rw01
+On rw01:
+- edit connections --> wired connection 1 --> ipv4 settings --> routes
+- address: 172.16.50.0 (anything on the DMZ network) netmask: 255.255.255.248 gateway: 10.0.17.120 (wan ip)
