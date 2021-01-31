@@ -46,3 +46,7 @@ commit
 save
 ```
 Try pinging Google.com
+
+## Configuring WEB01
+1) Ensure the network adapter is set to DMZ
+2)
