@@ -104,3 +104,7 @@ firewall-cmd --zone=public --add-port=80/tcp --permanent
 On rw01:
 - edit connections --> wired connection 1 --> ipv4 settings --> routes
 - address: 172.16.50.0 (allows for anything on the DMZ network) netmask: 255.255.255.248 gateway: 10.0.17.120 (wan ip)  
+## Configure rsyslog on log01
+```
+
+```
