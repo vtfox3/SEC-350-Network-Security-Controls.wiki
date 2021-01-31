@@ -82,3 +82,4 @@ set service dns forwarding allow-from 172.16.50.0/29
 commit
 save 
 ```
+## Configure log01
