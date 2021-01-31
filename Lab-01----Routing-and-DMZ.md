@@ -18,3 +18,12 @@ commit
 save
 exit
 ```
+3) Setting eth0 address:
+
+```
+configure
+delete interfaces ethernet eth0 address dhcp
+set interfaces ethernet eth0 address [address]/[netmask]
+commit
+save
+```
