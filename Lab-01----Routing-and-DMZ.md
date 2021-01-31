@@ -5,3 +5,7 @@
 4) in the top right, click the network button, edit network connections, wired connection 1  
   - IPv4 settings: Address - 10.0.17.20 | Netmask - 24 | Gateway - 10.0.17.2 | DNS 10.0.17.2  
 ## Configuring FW01:
+1) Make sure the 3 network adapters are configured as follows:
+  - NET1: WAN
+  - NET2: DMZ
+  - NET3: LAN
