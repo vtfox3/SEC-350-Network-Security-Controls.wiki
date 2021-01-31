@@ -9,3 +9,11 @@
   - NET1: WAN
   - NET2: DMZ
   - NET3: LAN
+2) Configuring Hostname:
+```
+configure
+set system host-name fw1-yourname
+commit
+save
+exit
+```
