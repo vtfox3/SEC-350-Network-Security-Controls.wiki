@@ -83,3 +83,6 @@ commit
 save 
 ```
 ## Configure log01
+- Ensure log01 network adapter is on DMZ network
+- Using NMTUI configure hostname 
+- In NMTUI set IPv4 address to 172.16.50.5/29 and DNS + DHCP address to 172.16.50.2
