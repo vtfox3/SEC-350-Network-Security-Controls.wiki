@@ -131,3 +131,8 @@ Test from web01 to log01:
 - **WEB01** ``` sudo systemctl restart rsyslog ```  
 ``` logger -t test TestFromWeb01James ```   
 - **LOG01** ``` sudo tail /var/log/messages ```
+
+## rw01 --> SSH --> web01 --> SSH --> log01
+Open rw01 terminal and ssh into web01 (ssh james@172.16.50.3)  
+Then ssh into log01 (ssh james@172.16.50.5)
+## DONE
