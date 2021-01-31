@@ -27,3 +27,12 @@ set interfaces ethernet eth0 address [address]/[netmask]
 commit
 save
 ```
+4) Set a description of that interface
+
+```
+[from configure]
+set interfaces ethernet eth0 description SEC350-WAN
+commit
+save
+exit
+```
