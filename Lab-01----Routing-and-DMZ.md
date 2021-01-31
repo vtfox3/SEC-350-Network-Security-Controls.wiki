@@ -51,7 +51,7 @@ Try pinging Google.com
 1) Ensure the network adapter is set to DMZ
 2) Set hostname:
 ```
-hostnamectl set-hostname web01-james
+hostnamectl set-hostname web01-james -- this can also be done within NMTUI
 ```
 3) Create sudo user
 ```
@@ -63,3 +63,4 @@ usermod -aG wheel james
 4) Set IP information using NMTUI
 - IPv4 address is that of the web01 DMZ address (172.16.50.3/29)
 - Gateway and DNS are that of the DMZ interface on fw01 (172.16.50.2) for devices within the DMZ
+- Within NMTUI, make sure to activate the ens192 connection
