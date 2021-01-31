@@ -115,3 +115,9 @@ To check if rsyslog is listening:
 ```
 sudo netstat -tupan | grep 514
 ```
+## configure rsyslog on web01
+create the file /etc/rsyslog.d/sec350.conf on web01  
+within this file:
+```
+user.notice @172.16.50.5
+```
