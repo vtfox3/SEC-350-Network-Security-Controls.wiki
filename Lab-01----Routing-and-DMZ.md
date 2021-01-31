@@ -49,4 +49,14 @@ Try pinging Google.com
 
 ## Configuring WEB01
 1) Ensure the network adapter is set to DMZ
-2)
+2) Set hostname:
+```
+hostnamectl set-hostname web01-james
+```
+3) Create sudo user
+```
+useradd james
+passwd james
+(password)
+usermod -aG wheel james
+``` 
