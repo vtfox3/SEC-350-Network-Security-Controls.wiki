@@ -126,3 +126,6 @@ user=syslog facility
 notice=syslog priority  
 @=UDP, @@ means TCP, so we are only going to send UDP  
 172.16.50.5=Remote Syslog Server  
+
+Test from web01 to log01:
+- WEB01: ``` sudo systemctl restart rsyslog ```
