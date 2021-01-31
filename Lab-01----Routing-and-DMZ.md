@@ -64,3 +64,14 @@ usermod -aG wheel james
 - IPv4 address is that of the web01 DMZ address (172.16.50.3/29)
 - Gateway and DNS are that of the DMZ interface on fw01 (172.16.50.2) for devices within the DMZ
 - Within NMTUI, make sure to activate the ens192 connection
+
+## NAT and DNS forewarding on FW01
+```
+configure
+set nat source rule 10 description “NAT FROM DMZ to WAN”
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit
+save
+```
