@@ -106,5 +106,6 @@ On rw01:
 - address: 172.16.50.0 (allows for anything on the DMZ network) netmask: 255.255.255.248 gateway: 10.0.17.120 (wan ip)  
 ## Configure rsyslog on log01
 ```
-
+firewall-cmd --zone=public --add-port=514/tcp --permanent
+firewall-cmd --zone=public --add-port=514/udp --permanent
 ```
