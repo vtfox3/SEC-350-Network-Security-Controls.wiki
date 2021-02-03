@@ -8,4 +8,5 @@ Welcome to my SEC-350-Network-Security-Controls wiki!
 [[Lab 02 -- Logging]] 
  
 ---
-## Assessment Guides:
+## Assessment Guides:  
+[[Assessment #1]]
