@@ -1,1 +1,1 @@
-[[Lab 02 - Logging]]
+[[Lab 02 -- Logging]]
