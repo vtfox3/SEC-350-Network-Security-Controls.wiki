@@ -8,5 +8,7 @@ sudo wget http://10.0.17.3/sec350/03-sec350.conf
 
 Move this file to /etc/rsyslog.d/ file folder ``` sudo mv 03-sec350.conf /etc/rsyslog.d ```  
 
+### Testing logging using web01:  
 3) restart rsyslog service ``` sudo systemctl restart rsyslog ```
-4) 
+4) LOG01: ``` sudo tail /var/log/messages ```
+5) WEB01 logger ``` -t test TestFromWeb01James ```
