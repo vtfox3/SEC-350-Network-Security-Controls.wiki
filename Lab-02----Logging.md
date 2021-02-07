@@ -7,5 +7,6 @@ sudo wget http://10.0.17.3/sec350/03-sec350.conf
 ```
 
 Move this file to /etc/rsyslog.d/ file folder ``` sudo mv 03-sec350.conf /etc/rsyslog.d ```  
+
 3) restart rsyslog service ``` sudo systemctl restart rsyslog ```
 4) 
