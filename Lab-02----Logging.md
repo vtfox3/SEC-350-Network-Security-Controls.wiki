@@ -11,4 +11,4 @@ Move this file to /etc/rsyslog.d/ file folder ``` sudo mv 03-sec350.conf /etc/rs
 ### Testing logging using web01:  
 3) restart rsyslog service ``` sudo systemctl restart rsyslog ```
 4) LOG01: ``` sudo tail /var/log/messages ```
-5) WEB01: ``` logger -t test TestFromWeb01James ```
+5) WEB01: ``` logger -t test SEC350 Testing from Web01 to Log01 with Custom RsysLog Config ```
