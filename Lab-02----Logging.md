@@ -4,4 +4,4 @@
 ```
 sudo wget http://10.0.17.3/sec350/03-sec350.conf
 ```
-Move this file to /etc/rsyslog.d/ file folder
+  Move this file to /etc/rsyslog.d/ file folder
