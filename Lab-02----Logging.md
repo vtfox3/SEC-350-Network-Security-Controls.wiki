@@ -39,4 +39,7 @@ save
 ``` rpm -ivh splunk-8.0.5.rpm ```
 11) start splunk  
 ``` cd /opt/splunk/bin ```  
-``` ./splunk start --accept-liscense ```
+``` ./splunk start --accept-liscense ```  
+scroll through splunk's user agreement  
+it will ask you to enter an admin username (james) and a password  
+``` ./splunk enable boot-start ``` 
