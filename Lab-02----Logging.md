@@ -49,3 +49,10 @@ it will ask you to enter an admin username (james) and a password
 ``` systemctl restart firewalld.service ```  
 ``` systemctl start splunk ```  
 You can now log in to splunk on rw01 _http://172.16.50.5:8000_
+
+## Set up splunk:
+Settings --> data inputs --> files and directories --> new local file and directory  
+Name of file/dir: /var/log/remote-syslog  
+change source from automatic to select: select linux_messages_syslog  
+Change constant value to segment path, select segment #4
+create new index called remote-syslog
