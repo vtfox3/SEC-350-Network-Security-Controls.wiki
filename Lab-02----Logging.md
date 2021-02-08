@@ -11,4 +11,9 @@ Move this file to /etc/rsyslog.d/ file folder ``` sudo mv 03-sec350.conf /etc/rs
 ### Testing logging using web01:  
 3) restart rsyslog service ``` sudo systemctl restart rsyslog ```
 4) LOG01: ``` ls -lR --color /var/log/remote-syslog/ ```
-5) WEB01: ``` logger -t test SEC350 Testing from Web01 to Log01 with Custom RsysLog Config ```
+5) WEB01: ``` logger -t test SEC350 Testing from Web01 to Log01 with Custom RsysLog Config ```  
+**This will show up in the remote-syslog file location on log01**
+
+## Web01 authpriv logging:  
+On Web01, under /etc/rsyslog.d/sec350.conf ammend the file to include the line ``` authpriv.* @172.16.50.5 ``` directly under the previous line from lab01.  
+Now attempt to ssh into web01 from rw01 two times, with the first attempt using the incorrect password ``` ssh james@172.16.50.3 ```
