@@ -55,4 +55,5 @@ Settings --> data inputs --> files and directories --> new local file and direct
 Name of file/dir: /var/log/remote-syslog  
 change source from automatic to select: select linux_messages_syslog  
 Change constant value to segment path, select segment #4
-create new index called remote-syslog
+create new index called remote-syslog  
+**Within splunk do a new search _index="remote-syslog"_**
