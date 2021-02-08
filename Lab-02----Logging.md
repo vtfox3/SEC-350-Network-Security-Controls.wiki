@@ -43,3 +43,7 @@ save
 scroll through splunk's user agreement  
 it will ask you to enter an admin username (james) and a password  
 ``` ./splunk enable boot-start ``` -- this enables splunk to start when the machine starts
+
+## allow splunk's WebUI through the log01 firewall  
+``` firewall-cmd --zone=public --add-port=8000/tcp --permanent ```   
+``` firewall-cmd --reload ```
