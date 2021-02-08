@@ -61,7 +61,7 @@ create new index called remote-syslog
 ## Enable SSH login on fw01
 ```
 configure
-set service ssh listen-address 10.0.17.150  
+set service ssh listen-address 10.0.17.120  
 commit
 save
 ```
