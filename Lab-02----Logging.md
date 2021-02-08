@@ -46,4 +46,5 @@ it will ask you to enter an admin username (james) and a password
 
 ## allow splunk's WebUI through the log01 firewall  
 ``` firewall-cmd --zone=public --add-port=8000/tcp --permanent ```   
-``` systemctl restart firewalld.service ```
+``` systemctl restart firewalld.service ```  
+``` systemctl start splunk ```
