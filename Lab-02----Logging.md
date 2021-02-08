@@ -57,3 +57,11 @@ change source from automatic to select: select linux_messages_syslog
 Change constant value to segment path, select segment #4
 create new index called remote-syslog  
 **Within splunk do a new search ``` index="remote-syslog" ```
+
+## Enable SSH login on fw01
+```
+edit  
+set service ssh listen-address 10.0.17.150  
+commit
+save
+```
