@@ -38,5 +38,5 @@ save
 10) install splunk  
 ``` rpm -ivh splunk-8.0.5.rpm ```
 11) start splunk  
-``` cd /opt/splunk/bin ```
+``` cd /opt/splunk/bin ```  
 ``` ./splunk start --accept-liscense ```
