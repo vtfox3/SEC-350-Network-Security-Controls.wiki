@@ -31,3 +31,9 @@ save
 ## install tree  
 ``` yum install tree -y ```  
 ``` tree /var/log/remote-syslog ```  
+
+## installing splunk:  
+9) copy splunk from the webserver (10.0.17.3)  
+``` wget -c http://10.0.17.3/sec350/splunk-8.0.5.rpm ```  
+10) install splunk  
+``` rpm -ivh splunk-8.0.5.rpm ```
