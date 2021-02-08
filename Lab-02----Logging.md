@@ -42,4 +42,4 @@ save
 ``` ./splunk start --accept-liscense ```  
 scroll through splunk's user agreement  
 it will ask you to enter an admin username (james) and a password  
-``` ./splunk enable boot-start ``` 
+``` ./splunk enable boot-start ``` -- this enables splunk to start when the machine starts
