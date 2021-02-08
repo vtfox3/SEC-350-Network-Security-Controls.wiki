@@ -37,3 +37,6 @@ save
 ``` wget -c http://10.0.17.3/sec350/splunk-8.0.5.rpm ```  
 10) install splunk  
 ``` rpm -ivh splunk-8.0.5.rpm ```
+11) start splunk  
+``` cd /opt/splunk/bin ```
+``` ./splunk start --accept-liscense ```
