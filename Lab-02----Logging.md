@@ -15,6 +15,6 @@ Move this file to /etc/rsyslog.d/ file folder ``` sudo mv 03-sec350.conf /etc/rs
 **This will show up in the remote-syslog file location on log01**
 
 ## Web01 authpriv logging:  
-On Web01, under /etc/rsyslog.d/sec350.conf ammend the file to include the line ``` authpriv.* @172.16.50.5 ``` directly under the previous line from lab01.  
-Now attempt to ssh into web01 from rw01 two times, with the first attempt using the incorrect password: ``` ssh james@172.16.50.3 ```  
-Take a look on log01 to see the incorrect logins: ``` ls -l /var/log/remote-syslog/web01-james ``` ``` cat /var/log/remote-syslog/web01-james/*sshd*.log ``` Note: the two stars around "sshd" allow you to segment that out without typing the date/timestamp of the file
+5) On Web01, under /etc/rsyslog.d/sec350.conf ammend the file to include the line ``` authpriv.* @172.16.50.5 ``` directly under the previous line from lab01.  
+6) Now attempt to ssh into web01 from rw01 two times, with the first attempt using the incorrect password: ``` ssh james@172.16.50.3 ```  
+7) Take a look on log01 to see the incorrect logins: ``` ls -l /var/log/remote-syslog/web01-james ``` ``` cat /var/log/remote-syslog/web01-james/*sshd*.log ``` Note: the two stars around "sshd" allow you to segment that out without typing the date/timestamp of the file
