@@ -22,7 +22,7 @@ Move this file to /etc/rsyslog.d/ file folder ``` sudo mv 03-sec350.conf /etc/rs
 ## FW01 authpriv config:
 8) adjust vyos config to send authentication messages from fw01 to log01  
 ``` 
-edit  
+configure
 set system syslog host 172.16.50.5 facility authpriv level info  
 commit  
 save
@@ -60,7 +60,7 @@ create new index called remote-syslog
 
 ## Enable SSH login on fw01
 ```
-edit  
+configure
 set service ssh listen-address 10.0.17.150  
 commit
 save
