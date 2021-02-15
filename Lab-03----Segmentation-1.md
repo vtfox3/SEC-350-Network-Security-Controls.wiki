@@ -127,4 +127,7 @@ set system syslog host 172.16.200.10 facility authpriv level info
 commit
 save 
 ```
-
+---
+### Configure logging on fw-mgmt
+This machine hasn't yet been given the ability to send logs, so repeat the same process as was done on fw01 as this is also a vyos machine.  
+### Don't forget to restart rsyslog on all machines (log01, fw01, fw-mgmt, and web01) 
