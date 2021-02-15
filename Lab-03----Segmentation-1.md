@@ -26,3 +26,4 @@ set service DNS forwarding allow-from 172.16.150.0/24
 commit
 save 
 ```
+This should now allow you to ping the LAN gateway (172.16.150.2)
