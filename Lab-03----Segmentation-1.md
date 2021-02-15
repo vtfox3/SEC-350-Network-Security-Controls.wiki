@@ -104,3 +104,4 @@ set service DNS forwarding allow-from 172.16.200.0/28
 commit
 save 
 ```
+This should now allow you to ping google.com and other nameservers from log01 from behind the mgmt firewall
