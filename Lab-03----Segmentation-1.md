@@ -136,5 +136,5 @@ View log activity in log01's /var/log/remote-syslog using the tree command
 ## MGMT machine configuration:
 1) Set  the network adapter to SEC350-MGMT
 2) Set the hostname to mgmt01-james
-3) Create a new user named "james-adm" and make it an administrator
+3) Create a new user named "[name]-adm" and make it an administrator
 4) 
