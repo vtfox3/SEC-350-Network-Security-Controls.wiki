@@ -67,4 +67,11 @@ set system-name-server 10.0.17.2
 commit
 save
 ```
+DNS Forwarding:
+```
+set service dns forwarding listen-address 172.16.150.2
+set service dns forwarding allow-from 172.16.50.0/28
+commit
+save 
+```
 Try pinging Google.com
