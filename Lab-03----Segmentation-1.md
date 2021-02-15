@@ -21,7 +21,7 @@ save
 ```
 DNS forwarding:
 ```
-set service DNS forwarding listen-address 172.16.50.2
+set service DNS forwarding listen-address 172.16.150.2
 set service DNS forwarding allow-from 172.16.150.0/24
 commit
 save 
