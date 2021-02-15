@@ -114,3 +114,8 @@ set protocols static route 172.16.200.0/28 next-hop 172.16.150.3
 commit
 save
 ```
+---
+## Reconfiguring logging on Web01
+Since we moved log01 behind mgmt firewall, we need to change the ip address that web01 sends its log files to.
+1) traverse to /etc/rsyslog.d and vi into the sec350.conf file. Change both IP addresses to ```172.16.200.10```
+
