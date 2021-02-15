@@ -139,4 +139,5 @@ View log activity in log01's /var/log/remote-syslog using the tree command
 3) Create a new user named "[name]-adm" and make it an administrator
 4) IP Address: 172.16.200.11  
 Netmask: 255.255.255.240  
-Gateway & DNS: 172.16.200.2  
+Gateway & DNS: 172.16.200.2 
+## This places the mgmt machine behind the mgmt firewall, which is behind fw01... extra protection 
