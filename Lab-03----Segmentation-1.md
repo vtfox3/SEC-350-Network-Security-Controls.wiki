@@ -30,4 +30,40 @@ This should now allow you to ping the LAN gateway (172.16.150.2)
 ---
 ## Configuring fw-mgmt
 1) Set network adapter 1 to LAN and network adapter 2 to MGMT
-2) 
+2) Configuring Hostname:
+
+```
+configure
+set system host-name fw1-yourname
+commit
+save
+exit
+```
+3) Setting eth0 address: (Do this for eth1 and eth2, no need to delete interface dhcp for all of them as dhcp is only attached to eth0)
+
+```
+configure
+delete interfaces ethernet eth0 address dhcp
+set interfaces ethernet eth0 address [address]/[netmask]
+commit
+save
+```
+4) Set a description of that interface (do this for all interfaces)
+
+```
+configure
+set interfaces ethernet eth0 description SEC350-WAN
+commit
+save
+exit
+```
+5) Set default gateway and DNS server to SEC-350-Gateway Firewall (10.0.17.2), points WAN interface to the internet
+
+```
+configure
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system-name-server 10.0.17.2
+commit
+save
+```
+Try pinging Google.com
