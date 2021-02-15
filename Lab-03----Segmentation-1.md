@@ -105,3 +105,10 @@ commit
 save 
 ```
 This should now allow you to ping google.com and other nameservers from log01 from behind the mgmt firewall
+---
+## FW01 static route:
+Since the route from log01, which is now behind the mgmt firewall, is unknown, anything not on the mgmt network doesn't have a direct connectioon to mgmt. To allow devices to communicate with mgmt, set a static route.
+1) allow packets through the LAN interface on fw-mgmt:
+```
+set protocols static route 172.16.200.0/28 next-hop 172.16.150.3
+```
