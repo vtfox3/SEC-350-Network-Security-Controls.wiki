@@ -27,3 +27,7 @@ commit
 save 
 ```
 This should now allow you to ping the LAN gateway (172.16.150.2)
+---
+## Configuring fw-mgmt
+1) Set network adapter 1 to LAN and network adapter 2 to MGMT
+2) 
