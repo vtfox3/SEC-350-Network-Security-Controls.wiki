@@ -75,3 +75,13 @@ commit
 save 
 ```
 Try pinging Google.com
+---
+Log01:  
+Since the DMZ is an awful place for a log server, we're gonna move it behind FW-MGMT to provide better protection.
+1) Change the network adapter from DMZ to SEC350-MGMGT
+2) Edit the IP address and default gateway of this machine 
+```
+IP: 172.16.200.10/28
+Gateway: 172.16.200.2
+DNS: 172.16.200.2
+``` 
