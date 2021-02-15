@@ -85,3 +85,13 @@ IP: 172.16.200.10/28
 Gateway: 172.16.200.2
 DNS: 172.16.200.2
 ``` 
+3) Create NAT source rules for MGMT
+```
+configure
+set nat source rule 10 description “NAT FROM MGMT to LAN”
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.200.0/28
+set nat source rule 10 translation address masquerade
+commit
+save
+```
