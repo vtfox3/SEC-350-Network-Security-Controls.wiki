@@ -73,8 +73,10 @@ set service dns forwarding listen-address 172.16.150.2
 set service dns forwarding allow-from 172.16.50.0/28
 commit
 save 
-```
-Try pinging Google.com
+```  
+
+Try pinging Google.com  
+
 ---
 Log01:  
 Since the DMZ is an awful place for a log server, we're gonna move it behind FW-MGMT to provide better protection.
