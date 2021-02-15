@@ -132,3 +132,9 @@ save
 This machine hasn't yet been given the ability to send logs, so repeat the same process as was done on fw01 as this is also a vyos machine.  
 ### Don't forget to restart rsyslog on all machines (log01, fw01, fw-mgmt, and web01)   
 View log activity in log01's /var/log/remote-syslog using the tree command
+---
+## MGMT machine configuration:
+1) Set  the network adapter to SEC350-MGMT
+2) Set the hostname to mgmt01-james
+3) Create a new user named "james-adm" and make it an administrator
+4) 
