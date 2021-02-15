@@ -63,7 +63,7 @@ exit
 ```
 configure
 set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
-set system-name-server 10.0.17.2
+set system name-server 10.0.17.2
 commit
 save
 ```
