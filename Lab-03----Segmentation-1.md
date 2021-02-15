@@ -12,7 +12,7 @@ DNS: 172.16.150.2
 ## Configuration on FW01 for the LAN configuration:
 ```
 configure
-set nat source rule 15 description “NAT FROM DMZ to WAN”
+set nat source rule 15 description “NAT FROM DMZ to LAN”
 set nat source rule 15 outbound-interface eth0
 set nat source rule 15 source address 172.16.150.0/24
 set nat source rule 15 translation address masquerade
