@@ -14,7 +14,7 @@ DNS: 172.16.150.2
 configure
 set nat source rule 10 description “NAT FROM DMZ to WAN”
 set nat source rule 10 outbound-interface eth0
-set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 source address 172.16.150.0/24
 set nat source rule 10 translation address masquerade
 commit
 save
@@ -22,7 +22,7 @@ save
 DNS forwarding:
 ```
 set service DNS forwarding listen-address 172.16.50.2
-set service DNS forwarding allow-from 172.16.50.0/29
+set service DNS forwarding allow-from 172.16.150.0/24
 commit
 save 
 ```
