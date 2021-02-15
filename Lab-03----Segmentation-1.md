@@ -116,6 +116,15 @@ save
 ```
 ---
 ## Reconfiguring logging on Web01
-Since we moved log01 behind mgmt firewall, we need to change the ip address that web01 sends its log files to.
+Since we moved log01 behind mgmt firewall, we need to change the IP address that web01 sends its log files to.
 1) traverse to /etc/rsyslog.d and vi into the sec350.conf file. Change both IP addresses to ```172.16.200.10```
+---
+## Reconfigure logging on fw01
+For the same reason, we have to change the IP that fw01 sends its logs to
+```
+configure
+set system syslog host 172.16.200.10 facility authpriv level info
+commit
+save 
+```
 
