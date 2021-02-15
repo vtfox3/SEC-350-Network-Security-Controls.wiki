@@ -111,4 +111,6 @@ Since the route from log01, which is now behind the mgmt firewall, is unknown, a
 1) allow packets through the LAN interface on fw-mgmt:
 ```
 set protocols static route 172.16.200.0/28 next-hop 172.16.150.3
+commit
+save
 ```
