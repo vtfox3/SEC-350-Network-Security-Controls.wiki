@@ -78,7 +78,7 @@ save
 Try pinging Google.com  
 
 ---
-Log01:  
+## Log01:  
 Since the DMZ is an awful place for a log server, we're gonna move it behind FW-MGMT to provide better protection.
 1) Change the network adapter from DMZ to SEC350-MGMGT
 2) Edit the IP address and default gateway of this machine 
