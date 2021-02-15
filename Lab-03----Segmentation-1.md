@@ -52,7 +52,8 @@ save
 
 ```
 configure
-set interfaces ethernet eth0 description SEC350-WAN
+set interfaces ethernet eth0 description James-LAN
+set interfaces ethernet eth1 description James-MGMT
 commit
 save
 exit
