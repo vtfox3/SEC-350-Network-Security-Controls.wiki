@@ -131,4 +131,7 @@ save
 and
 ```
 set firewall name DMZ-to-LAN rule 10 state established enable
+
+commit
+save
 ```
