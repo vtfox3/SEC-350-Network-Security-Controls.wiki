@@ -117,5 +117,7 @@ As of right now, communication between LAN and DMZ is broken. Fix this by making
 
 **7) Make a firewall rule on LAN-to-DMZ that allows port 80/tcp from LAN to web01**
 ```
+set firewall name LAN-to-DMZ rule 10 action accept
+set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
 
 ```
