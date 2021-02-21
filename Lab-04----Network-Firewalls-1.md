@@ -88,3 +88,9 @@ save
 ### Web01:
 run ```logger -t testfw Web01-to-Log01``` to help debug why syslog traffic doesn't work between DMZ and LAN  
 *note: web01 is on mgmt but fw01 doesn't know mgmt exists
+
+## Back on fw01:
+Check to see that fw01 dropped the traffic from web01:
+```
+cat /var/log/messages | grep --color DPT=514
+```
