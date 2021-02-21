@@ -85,3 +85,5 @@ set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
 commit
 save
 ```
+### Web01:
+run ```logger -t testfw Web01-to-Log01``` to help debug why syslog traffic doesn't work between DMZ and LAN *note: web01 is on mgmt but fw01 doesn't know mgmt exists
