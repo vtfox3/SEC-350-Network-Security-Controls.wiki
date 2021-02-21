@@ -107,4 +107,8 @@ set firewall name DMZ-to-LAN rule 10 protocol udp
 commit
 save
 ```
-After this, re-run the web01 test above, and check the logs on fw01 to see if it was successful
+After this, re-run the web01 test above, and check the logs on log01 to see if it was successful
+```
+sudo ls /var/log/remote-syslog/web01-james
+sudo find /var/log/remote-syslog/web01-james -iname "*testfw*" -exec cat {} \;
+```
