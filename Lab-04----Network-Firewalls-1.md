@@ -19,4 +19,8 @@ set firewall name WAN-to-DMZ enable-default-log
 set firewall name DMZ-to-WAN default-action drop
 set firewall name DMZ-to-WAN enable-default-log
 
+set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ
+set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN
+commit
+save
 ```
