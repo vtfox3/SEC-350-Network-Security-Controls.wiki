@@ -182,7 +182,9 @@ set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
 set firewall name LAN-to-MGMT rule 10 destination port 514
 set firewall name LAN-to-MGMT rule 10 protocol udp
 
-
+set firewall name LAN-to-MGMT rule 20 action accept
+set firewall name LAN-to-MGMT rule 20 destination address 172.16.200.10
+set firewall name LAN-to-MGMT rule 20 protocol icmp
 
 commit
 save
