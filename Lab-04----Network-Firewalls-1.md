@@ -38,3 +38,11 @@ commit
 save
 ```
 After doing so, try ```wget http://172.16.50.3/``` from rw01... this will fail, again, as can be seen from ```tail /var/log/messages``` within fw01. This time the failure is due to another firewall rule. The next step will be to explicitly tell the DMZ-to-WAN fw to allow authorized connections from WAN back out.
+4) To properly set this up, do the following:
+```
+configure
+set firewall name DMZ-to-WAN rule 1 action accept
+set firewall name DMZ-to-WAN rule 1 state established enable
+commit 
+save
+```
