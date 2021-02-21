@@ -136,6 +136,7 @@ set firewall name DMZ-to-LAN rule 1 state established enable
 commit
 save
 ```
+# LAN to WAN
 **8) Make a firewall rule for LAN-to-WAN**  
 ```
 configure
@@ -148,6 +149,7 @@ set firewall name LAN-to-WAN rule 1 action accept
 commit
 save
 ```
+# WAN to LAN
 **9) And another firewall rule for WAN-to-LAN**
 ```
 set firewall name WAN-to-LAN rule 1 action accept
