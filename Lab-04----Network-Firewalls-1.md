@@ -196,7 +196,9 @@ save
 ```
 configure
 
-
+set firewall name MGMT-to-LAN default-action drop
+set firewall name MGMT-to-LAN enable-default-log
+set firewall name MGMT-to-LAN rule 1 action accept
 
 commit
 save
