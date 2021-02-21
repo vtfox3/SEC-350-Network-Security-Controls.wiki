@@ -1,8 +1,8 @@
-**_Before starting this lab, ensure that:_  **
-**_rw01 can ping and browse to web01_  **
-**_web01 can ping wks01 (this worked without needing to set up a firewall rule for me)_  **
-**_web01 can ping log01_  **
-**_and log01 can ping web01 and wks01_ **
+**_Before starting this lab, ensure that:_  
+_rw01 can ping and browse to web01_  
+_web01 can ping wks01 (this worked without needing to set up a firewall rule for me)_  
+_web01 can ping log01_  
+_and log01 can ping web01 and wks01_ **
 ---  
 
 # Configuring fw01  
