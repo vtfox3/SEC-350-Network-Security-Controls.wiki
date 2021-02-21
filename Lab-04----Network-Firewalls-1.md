@@ -1,7 +1,7 @@
 ### _Before starting this lab, ensure that rw01 can ping and browse to web01, web01 can ping wks01 (this worked without needing to set up a firewall rule for me), web01 can ping log01, and log01 can ping web01 and wks01_  
 ---
 # Configuring fw01
-1) Create and link firewall zones to the three interfaces: 
+**1) Create and link firewall zones to the three interfaces: **
 ```
 configure
 set zone-policy zone WAN interface eth0
@@ -11,7 +11,7 @@ commit
 save
 ```
 ## WAN to DMZ
-2) Create firewalls from WAN to DMZ, and DMZ to WAN
+**2) Create firewalls from WAN to DMZ, and DMZ to WAN**
 ```
 configure
 set firewall name WAN-to-DMZ default-action drop
@@ -26,7 +26,7 @@ save
 ```
 After doing this, try ```wget http://172.16.50.3/``` from rw01... this will fail. You can see the failed log by running ```tail /var/log/messages``` from fw01. The important info within the log will be DST (destination address) and DPT (destination port), in this case 172.16.50.3 and 80 respectively  
   
-3) Next, we're going to allow traffic from WAN to the DMZ/web01:
+**3) Next, we're going to allow traffic from WAN to the DMZ/web01:**
 ```
 configure
 set firewall name WAN-to-DMZ rule 10 action accept
@@ -39,7 +39,7 @@ save
 ```
 After doing so, try ```wget http://172.16.50.3/``` from rw01... this will fail, again, as can be seen from ```tail /var/log/messages``` within fw01. This time the failure is due to another firewall rule. The next step will be to explicitly tell the DMZ-to-WAN fw to allow authorized connections from WAN back out.  
 
-4) To properly set this up, do the following:
+**4) To properly set this up, do the following:**
 ```
 configure
 set firewall name DMZ-to-WAN rule 1 action accept
