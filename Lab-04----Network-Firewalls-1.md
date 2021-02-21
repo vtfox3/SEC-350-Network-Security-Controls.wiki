@@ -1,0 +1,1 @@
+### Before starting this lab, ensure that rw01 can ping and browse to web01, web01 can ping wks01 (this worked without needing to set up a firewall rule for me), web01 can ping log01, and log01 can ping web01 and wks01
