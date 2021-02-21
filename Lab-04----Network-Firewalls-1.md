@@ -112,7 +112,7 @@ After this, re-run the web01 test above, and check the logs on log01 to see if i
 sudo ls /var/log/remote-syslog/web01-james
 sudo find /var/log/remote-syslog/web01-james -iname "*testfw*" -exec cat {} \;
 ```
-# LAN to DMZ
+## LAN to DMZ
 As of right now, communication between LAN and DMZ is broken. Fix this by making a firewall and zone policy that allows wks01 to browse to web01.  
 
 **7) Make a firewall rule on LAN-to-DMZ that allows port 80/tcp from LAN to web01**
