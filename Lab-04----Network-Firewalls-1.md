@@ -168,5 +168,15 @@ save
 # Configuring FW-MGMT:
 **10) Create LAN and MGMT zones on fw-mgmt:**
 ```
+set zone-policy zone LAN interface eth0
+set zone-policy zone MGMT interface eth1
 
+set firewall name LAN-to-MGMT default-action drop
+set firewall name LAN-to-MGMT enable-default-log
+set zone-policy zone MGMT from LAN firewall name LAN-to-MGMT
+
+set firewall name LAN-to-MGMT rule 10 action accept
+set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
+set firewall name LAN-to-MGMT rule 10 destination port 514
+set firewall name LAN-to-MGMT rule 10 protocol udp
 ```
