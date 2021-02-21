@@ -119,5 +119,6 @@ As of right now, communication between LAN and DMZ is broken. Fix this by making
 ```
 set firewall name LAN-to-DMZ rule 10 action accept
 set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
-
+set firewall name LAN-to-DMZ rule 10 destination port 80
+set firewall name LAN-to-DMZ rule 10 protocol tcp
 ```
