@@ -136,3 +136,14 @@ set firewall name DMZ-to-LAN rule 1 state established enable
 commit
 save
 ```
+**8) Make a firewall rule for LAN-to-WAN**  
+```
+configure
+
+set firewall name LAN-to-WAN default-action drop
+set firewall name LAN-to-WAN enable-default-log
+
+set firewall name LAN-to-WAN rule 1 action accept
+
+commit
+save
