@@ -147,3 +147,8 @@ set firewall name LAN-to-WAN rule 1 action accept
 
 commit
 save
+```
+**9) And another firewall rule for WAN-to-LAN**
+```
+
+```
