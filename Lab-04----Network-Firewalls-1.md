@@ -152,7 +152,12 @@ save
 ## WAN to LAN
 **9) And another firewall rule for WAN-to-LAN**
 ```
+configure
+
 set firewall name WAN-to-LAN default-action drop
 set firewall name WAN-to-LAN enable-default-log
 set firewall name WAN-to-LAN rule 1 action accept
+
+commit 
+save
 ```
