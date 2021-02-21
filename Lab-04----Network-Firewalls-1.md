@@ -72,3 +72,4 @@ set firewall name LAN-to-DMZ enable-default-log
 
 commit
 save
+```
