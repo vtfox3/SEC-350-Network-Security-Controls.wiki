@@ -166,3 +166,4 @@ commit
 save
 ```
 # Configuring FW-MGMT:
+**10) Create LAN and MGMT zones on fw-mgmt:**
