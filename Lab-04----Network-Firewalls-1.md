@@ -24,4 +24,14 @@ set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN
 commit
 save
 ```
-After doing this, try ```wget http://172.16.50.3/``` from rw01... this will fail. You can see the failed log by running ```tail /var/log/messages``` from fw01. The important info within the log will be DST (destination address) and DPT (destination port), in this case 172.16.50.3 and 80 respectively 
+After doing this, try ```wget http://172.16.50.3/``` from rw01... this will fail. You can see the failed log by running ```tail /var/log/messages``` from fw01. The important info within the log will be DST (destination address) and DPT (destination port), in this case 172.16.50.3 and 80 respectively  
+  
+3) Next, we're going to allow traffic from WAN to the DMZ/web01:
+```
+configure
+set firewall name WAN-to-DMZ rule 10 action accept
+set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3
+set firewall name WAN-to-DMZ rule 10 destination port 80
+set firewall name WAN-to-DMZ rule 10 protocol tcp
+set firewall name WAN-to-DMZ rule 10 description "Allow WAN Access to Web01 HTTP"
+```
