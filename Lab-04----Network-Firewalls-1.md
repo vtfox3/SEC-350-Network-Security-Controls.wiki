@@ -128,3 +128,7 @@ set firewall name LAN-to-DMZ rule 10 description "Allow LAN access to Web01 HTTP
 commit
 save
 ```
+and
+```
+set firewall name DMZ-to-LAN rule 10 state established enable
+```
