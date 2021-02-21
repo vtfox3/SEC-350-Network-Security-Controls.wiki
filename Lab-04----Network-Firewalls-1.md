@@ -1,1 +1,10 @@
-### _Before starting this lab, ensure that rw01 can ping and browse to web01, web01 can ping wks01 (this worked without needing to set up a firewall rule for me), web01 can ping log01, and log01 can ping web01 and wks01_
+### _Before starting this lab, ensure that rw01 can ping and browse to web01, web01 can ping wks01 (this worked without needing to set up a firewall rule for me), web01 can ping log01, and log01 can ping web01 and wks01_  
+---
+# Configuring fw01
+1) Create and link firewall zones to the three interfaces: 
+```
+configure
+set zone-policy zone WAN interface eth0
+set zone-policy zone DMZ interface eth1
+set zone-policy zone LAN interface eth2
+```
