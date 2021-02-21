@@ -94,3 +94,16 @@ Check to see that fw01 dropped the traffic from web01:
 ```
 cat /var/log/messages | grep --color DPT=514
 ```
+
+**6) Now we can allow the traffic through:**
+```
+configure
+
+set firewall name DMZ-to-LAN rule 10 action accept
+set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10
+set firewall name DMZ-to-LAN rule 10 destination port 514
+set firewall name DMZ-to-LAN rule 10 protocol udp
+
+commit
+save
+```
