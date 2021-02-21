@@ -10,9 +10,11 @@ _and log01 can ping web01 and wks01_
 **1) Create and link firewall zones to the three interfaces:**
 ```
 configure
+
 set zone-policy zone WAN interface eth0
 set zone-policy zone DMZ interface eth1
 set zone-policy zone LAN interface eth2
+
 commit
 save
 ```
@@ -20,6 +22,7 @@ save
 **2) Create firewalls from WAN to DMZ, and DMZ to WAN**
 ```
 configure
+
 set firewall name WAN-to-DMZ default-action drop
 set firewall name WAN-to-DMZ enable-default-log
 set firewall name DMZ-to-WAN default-action drop
@@ -27,6 +30,7 @@ set firewall name DMZ-to-WAN enable-default-log
 
 set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ
 set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN
+
 commit
 save
 ```
@@ -35,11 +39,13 @@ After doing this, try ```wget http://172.16.50.3/``` from rw01... this will fail
 **3) Next, we're going to allow traffic from WAN to the DMZ/web01:**
 ```
 configure
+
 set firewall name WAN-to-DMZ rule 10 action accept
 set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3
 set firewall name WAN-to-DMZ rule 10 destination port 80
 set firewall name WAN-to-DMZ rule 10 protocol tcp
 set firewall name WAN-to-DMZ rule 10 description "Allow WAN Access to Web01 HTTP"
+
 commit
 save
 ```
@@ -57,8 +63,12 @@ save
 We're going to create default firewalls for LAN and DMZ and link them to zone policies.
 ```
 configure
+
 set firewall name DMZ-to-LAN default-action drop
 set firewall name DMZ-to-LAN enable-default-log
 
 set firewall name LAN-to-DMZ default-action drop
 set firewall name LAN-to-DMZ enable-default-log
+
+commit
+save
