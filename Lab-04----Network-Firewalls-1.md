@@ -158,6 +158,9 @@ set firewall name WAN-to-LAN default-action drop
 set firewall name WAN-to-LAN enable-default-log
 set firewall name WAN-to-LAN rule 1 action accept
 
+set zone-policy zone WAN from LAN firewall name LAN-to-WAN
+set zone-policy zone LAN from WAN firewall name WAN-to-LAN
+
 commit 
 save
 ```
