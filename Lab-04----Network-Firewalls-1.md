@@ -130,7 +130,8 @@ save
 ```
 and
 ```
-set firewall name DMZ-to-LAN rule 10 state established enable
+set firewall name DMZ-to-LAN rule 1 action accept
+set firewall name DMZ-to-LAN rule 1 state established enable
 
 commit
 save
