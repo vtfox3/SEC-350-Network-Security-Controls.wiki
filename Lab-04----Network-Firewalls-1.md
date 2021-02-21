@@ -53,3 +53,12 @@ set firewall name DMZ-to-WAN rule 1 state established enable
 commit 
 save
 ```
+5) DMZ and LAN traffic:
+We're going to create default firewalls for LAN and DMZ and link them to zone policies.
+```
+configure
+set firewall name DMZ-to-LAN default-action drop
+set firewall name DMZ-to-LAN enable-default-log
+
+set firewall name LAN-to-DMZ default-action drop
+set firewall name LAN-to-DMZ enable-default-log
