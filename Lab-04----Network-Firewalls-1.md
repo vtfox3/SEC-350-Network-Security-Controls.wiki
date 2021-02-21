@@ -192,3 +192,12 @@ set firewall name LAN-to-MGMT rule 1 state established enable
 commit
 save
 ```
+**11) Create a MGMT-to-LAN rule that allows MGMT to initiate any connection**
+```
+configure
+
+
+
+commit
+save
+```
