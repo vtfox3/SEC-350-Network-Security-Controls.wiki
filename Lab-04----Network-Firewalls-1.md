@@ -107,3 +107,4 @@ set firewall name DMZ-to-LAN rule 10 protocol udp
 commit
 save
 ```
+After this, re-run the web01 test above, and check the logs on fw01 to see if it was successful
