@@ -73,3 +73,8 @@ set firewall name LAN-to-DMZ enable-default-log
 commit
 save
 ```
+Then set zone policy
+```
+set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
+set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
+```
