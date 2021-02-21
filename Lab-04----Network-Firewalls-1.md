@@ -2,7 +2,7 @@
 ---
 # Configuring fw01  
 
-**1) Create and link firewall zones to the three interfaces: **
+**1) Create and link firewall zones to the three interfaces:**
 ```
 configure
 set zone-policy zone WAN interface eth0
