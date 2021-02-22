@@ -176,6 +176,7 @@ set zone-policy zone MGMT interface eth1
 set firewall name LAN-to-MGMT default-action drop
 set firewall name LAN-to-MGMT enable-default-log
 set zone-policy zone MGMT from LAN firewall name LAN-to-MGMT
+set zone-policy zone LAN from MGMT firewall name MGMT-to-LAN
 
 set firewall name LAN-to-MGMT rule 10 action accept
 set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
