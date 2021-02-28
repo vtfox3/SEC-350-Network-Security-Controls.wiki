@@ -8,6 +8,7 @@ Welcome to my SEC-350-Network-Security-Controls wiki!
 [[Lab 02 -- Logging]]  
 [[Lab 03 -- Segmentation 1]]  
 [[Lab 04 -- Network Firewalls 1]]  
+[[Lab 05 -- Firewalls 2 and Web Proxies]]
  
 ---
 ## Assessment Guides:  
