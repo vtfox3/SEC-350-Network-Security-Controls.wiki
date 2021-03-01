@@ -5,11 +5,11 @@
 3. Make a rule on fw1 to allow web01 to update network time via WAN (port 123 UDP) 
 ``` 
 configure
-set firewall name DMZ-to-WAN rule 20 description "allow web01 to update network time"
-set firewall name DMZ-to-WAN rule 20 action accept
-set firewall name DMZ-to-WAN rule 20 destination address 172.16.50.3
-set firewall name DMZ-to-WAN rule 20 destination port 123
-set firewall name DMZ-to-WAN rule 20 protocol UDP
+set firewall name DMZ-to-WAN rule 10 description "allow web01 to update network time"
+set firewall name DMZ-to-WAN rule 10 action accept
+set firewall name DMZ-to-WAN rule 10 destination address 172.16.50.3
+set firewall name DMZ-to-WAN rule 10 destination port 123
+set firewall name DMZ-to-WAN rule 10 protocol UDP
  
 ``` 
 
@@ -28,3 +28,8 @@ save
 2. Default username and pword are same as other machines
 3. Make a named user account ``` useradd james ``` ``` passwd james ``` ``` usermod -aG wheel james ```
 4. ``` nmtui ``` --> activate a connection. Then edit the connection, changing the ip address to 172.16.50.4/29, and the gateway and DNS to 172.16.50.2 Finally, change the hostname of the machine to "proxy01-james"
+### on fw01:
+allow temp HTTP traffic from proxy01 to WAN
+```
+set firewall name DMZ-to-WAN rule 20 
+```
