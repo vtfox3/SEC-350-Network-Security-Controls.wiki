@@ -25,3 +25,5 @@ save
 ---
 # Configure Proxy01
 1. Ensure proxy01's network adapter is set to SEC350-DMZ
+2. Default username and pword are same as other machines
+3. Make a named user account ``` useradd james ```
