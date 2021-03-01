@@ -36,5 +36,6 @@ set firewall name DMZ-to-WAN rule 20 action accept
 set firewall name DMZ-to-WAN rule 20 source address 172.16.50.4
 set firewall name DMZ-to-WAN rule 20 destination port 80
 set firewall name DMZ-to-WAN rule 20 protocol tcp
-commit **_IMPORTANT: DO NOT SAVE, USE "EXIT DISCARD WHEN DONE INSTALLING SQUID"_**
+commit 
 ```
+**_IMPORTANT: DO NOT SAVE, USE "EXIT DISCARD WHEN DONE INSTALLING SQUID"_**
