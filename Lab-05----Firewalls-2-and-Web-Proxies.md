@@ -2,11 +2,23 @@
 # FW1
 1. ``` show system syslog host 172.16.200.10 ``` will display the rules set 
 2. ``` set system syslog host 172.16.200.10 facility kern level debug ``` making the firewall deny traffic using the kern facility at debug level. **important!!! ADD THIS TO BOTH FW1 AND FW-MGMT MACHINES**
-3. Make a rule on fw1 to allow web01 to update network time via WAN (port 123 UDP) ``` ``` and allow established traffic from WAN to DMZ 
+3. Make a rule on fw1 to allow web01 to update network time via WAN (port 123 UDP) 
 ``` 
 configure
-set firewall name WAN-to-DMZ rule 30 action accept
-set firewall name WAN-to-DMZ rule 30 state established enable
+set firewall name DMZ-to-WAN rule 20 description "allow web01 to update network time"
+set firewall name DMZ-to-WAN rule 20 action accept
+set firewall name DMZ-to-WAN rule 20 destination address 172.16.50.3
+set firewall name DMZ-to-WAN rule 20 destination port 123
+set firewall name DMZ-to-WAN rule 20 destination port UDP
+ 
+``` 
+
+and allow established traffic from WAN to DMZ 
+
+``` 
+configure
+set firewall name WAN-to-DMZ rule 1 action accept
+set firewall name WAN-to-DMZ rule 1 state established enable
 commit 
 save 
 ---
