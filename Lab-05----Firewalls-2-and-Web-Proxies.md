@@ -27,4 +27,4 @@ save
 1. Ensure proxy01's network adapter is set to SEC350-DMZ
 2. Default username and pword are same as other machines
 3. Make a named user account ``` useradd james ``` ``` passwd james ``` ``` usermod -aG wheel james ```
-4. ``` nmtui ``` --> activate a connection. Then edit the connection, changing the ip address to 172.16.50.4/29
+4. ``` nmtui ``` --> activate a connection. Then edit the connection, changing the ip address to 172.16.50.4/29, and the gateway and DNS to 172.16.50.2 
