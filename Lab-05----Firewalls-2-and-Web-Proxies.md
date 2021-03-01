@@ -24,3 +24,4 @@ save
 ```
 ---
 # Configure Proxy01
+1. Ensure proxy01's network adapter is set to SEC350-DMZ
