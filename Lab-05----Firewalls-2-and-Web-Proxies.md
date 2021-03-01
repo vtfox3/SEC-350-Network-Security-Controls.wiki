@@ -21,4 +21,6 @@ set firewall name WAN-to-DMZ rule 1 action accept
 set firewall name WAN-to-DMZ rule 1 state established enable
 commit 
 save 
+```
 ---
+# Configure Proxy01
