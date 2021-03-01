@@ -9,7 +9,7 @@ set firewall name DMZ-to-WAN rule 20 description "allow web01 to update network 
 set firewall name DMZ-to-WAN rule 20 action accept
 set firewall name DMZ-to-WAN rule 20 destination address 172.16.50.3
 set firewall name DMZ-to-WAN rule 20 destination port 123
-set firewall name DMZ-to-WAN rule 20 destination port UDP
+set firewall name DMZ-to-WAN rule 20 protocol UDP
  
 ``` 
 
