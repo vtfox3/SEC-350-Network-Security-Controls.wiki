@@ -96,3 +96,4 @@ sudo vi /etc/yum.repos.d/CentOS-Base.repo
 *Comment out all of the mirrorlist lines*
 *uncomment Baseurl lines*
 ```
+on both machines, run ``` yum clean all ``` and ``` yum search wireshark ```
