@@ -39,3 +39,7 @@ set firewall name DMZ-to-WAN rule 20 protocol tcp
 commit 
 ```
 **_IMPORTANT: DO NOT SAVE, USE "EXIT DISCARD" WHEN DONE INSTALLING SQUID_**
+### Back on Proxy01
+```
+yum install squid
+```
