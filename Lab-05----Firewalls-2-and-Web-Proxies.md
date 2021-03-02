@@ -41,5 +41,5 @@ commit
 **_IMPORTANT: DO NOT SAVE, USE "EXIT DISCARD" WHEN DONE INSTALLING SQUID_**
 ### Back on Proxy01
 ```
-sudo yum install squid
+sudo yum install squid -y
 ```
