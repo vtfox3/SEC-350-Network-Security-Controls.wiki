@@ -88,4 +88,6 @@ sudo vi /etc/yum.conf
 
 #SEC350
 proxy=http://172.16.50.4:3128
+
+*Comment out all of the mirrorlist lines*
 ```
