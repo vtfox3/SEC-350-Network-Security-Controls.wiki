@@ -40,6 +40,7 @@ commit
 ```
 **_IMPORTANT: DO NOT SAVE, USE "EXIT DISCARD" WHEN DONE INSTALLING SQUID_**
 ### Back on Proxy01
+Install squid onto this machine using the following commands:
 ```
 sudo yum install squid -y
 systemctl start squid.service
