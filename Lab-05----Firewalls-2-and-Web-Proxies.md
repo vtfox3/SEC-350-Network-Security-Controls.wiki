@@ -99,5 +99,10 @@ sudo vi /etc/yum.repos.d/CentOS-Base.repo
 on both machines, run ``` yum clean all ``` and ``` yum search wireshark ```
 
 ## On Splunk:
-search: 172.16.200.10:8000/en-US/app/search/field_extractor  
-select ```sourcetype```
+* search: 172.16.200.10:8000/en-US/app/search/field_extractor  
+* select ```sourcetype``` : ```linux_messages_syslog``` , and find an entry you wish to filter  
+* Use regular expressions  
+* Highlight the field you want to parse, name it, add extraction
+  * ensure there's at least one other direction/firewall
+* finish
+* now do a new search ``` index="remote-syslog1" process=kernel ``` in the top left pane select "firewall_name", and select Top Values
