@@ -64,3 +64,8 @@ local7.info @172.16.200.10
 ```
 ---
 # Configure WEB01 to use proxy
+6. In System Settings, go to Network and Internet, then to Proxy, and set the proxy address to 172.16.50.4 and the port to 3128  
+### On fw01 add a LAN-to-DMZ rule that sets the destination address to that of the proxy server's IP, and sets the destination port to the tcp port associated with squid
+```
+set firewall name LAN-to-DMZ 
+``` 
