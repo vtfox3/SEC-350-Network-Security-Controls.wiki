@@ -42,4 +42,8 @@ commit
 ### Back on Proxy01
 ```
 sudo yum install squid -y
+systemctl start squid.service
+systemctl enable squid
+firewall-cmd --add-service=squid --permanent
+firewall--cmd --reload
 ```
