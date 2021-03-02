@@ -76,3 +76,5 @@ set firewall name LAN-to-DMZ rule 20 destination address 172.16.50.4
 set firewall name LAN-to-DMZ rule 20 destination port 3128
 set firewall name LAN-to-DMZ rule 20 protocol tcp
 ``` 
+## On fw01:  
+``` del firewall name LAN-to-WAN rule 1 ```
