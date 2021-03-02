@@ -48,3 +48,4 @@ systemctl enable squid
 firewall-cmd --add-service=squid --permanent
 firewall--cmd --reload
 ```
+After this is done, back on **fw01** you can "exit discard" to get rid of firewall rule 20, as it won't be needed anymore
