@@ -68,5 +68,8 @@ local7.info @172.16.200.10
 ### On fw01  
 add a LAN-to-DMZ rule that sets the destination address to that of the proxy server's IP, and sets the destination port to the tcp port associated with squid
 ```
-set firewall name LAN-to-DMZ 
+set firewall name LAN-to-DMZ rule 20 action accept
+set firewall name LAN-to-DMZ rule 20 destination address 172.16.50.4
+set firewall name LAN-to-DMZ rule 20 destination port 3128
+set firewall name LAN-to-DMZ rule 20 protocol tcp
 ``` 
