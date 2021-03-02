@@ -78,3 +78,14 @@ set firewall name LAN-to-DMZ rule 20 protocol tcp
 ``` 
 ## On fw01:  
 ``` del firewall name LAN-to-WAN rule 1 ```
+
+## On Web01 and log01:   
+configure yum to use the DMZ based proxy server
+```
+sudo vi /etc/yum.conf
+
+*Top lines of this file*
+
+#SEC350
+proxy=http://172.16.50.4:3128
+```
