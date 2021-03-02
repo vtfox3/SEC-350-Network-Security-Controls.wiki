@@ -94,5 +94,5 @@ then:
 sudo vi /etc/yum.repos.d/CentOS-Base.repo
 
 *Comment out all of the mirrorlist lines*
-*uncomment Baseurl line*
+*uncomment Baseurl lines*
 ```
