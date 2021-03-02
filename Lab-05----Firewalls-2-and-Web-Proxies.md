@@ -62,3 +62,5 @@ user.notice @172.16.200.10
 authpriv.* @172.16.200.10
 local7.info @172.16.200.10
 ```
+---
+# Configure WEB01 to use proxy
