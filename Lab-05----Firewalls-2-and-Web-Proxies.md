@@ -55,3 +55,7 @@ On proxy01, traverse to /etc/squid and make a backup of "squid.conf"
 cp squid.conf squid.conf.bak
 ```
 For squid.conf setup refer to this file: https://docs.google.com/document/d/1AXV6GOIA9EZyx_9M1miLH3z8FLJpR7MKBuS8j5pm-ng/edit
+5. Edit /etc/rsyslog.d/sec350.conf to contain:
+```
+local7.info @172.16.200.10
+```
