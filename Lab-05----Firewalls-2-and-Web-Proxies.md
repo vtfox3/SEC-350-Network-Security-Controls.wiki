@@ -62,7 +62,9 @@ user.notice @172.16.200.10
 authpriv.* @172.16.200.10
 local7.info @172.16.200.10
 ```
+
 then ``` systemctl restart rsyslog ``` This will enable proxy01 to show up on log01's /var/log/remote-syslog directory
+
 ---
 # Configure WEB01 to use proxy
 6. In System Settings, go to Network and Internet, then to Proxy, and set the proxy address to 172.16.50.4 and the port to 3128  
