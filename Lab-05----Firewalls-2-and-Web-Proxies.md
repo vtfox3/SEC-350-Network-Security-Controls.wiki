@@ -97,3 +97,7 @@ sudo vi /etc/yum.repos.d/CentOS-Base.repo
 *uncomment Baseurl lines*
 ```
 on both machines, run ``` yum clean all ``` and ``` yum search wireshark ```
+
+## On Splunk:
+search: 172.16.200.10:8000/en-US/app/search/field_extractor  
+select ```sourcetype```
