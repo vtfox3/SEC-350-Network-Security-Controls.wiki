@@ -20,6 +20,7 @@ sudo service rsyslog restart
 ```
     
    _check /var/log/ to see if remote-syslog is there now_
+#### Follow this link for help https://support.logz.io/hc/en-us/articles/209486429-Troubleshooting-Rsyslog-SELinux-configuration 
 
 ### Testing logging using web01:  
 3) restart rsyslog service ``` sudo systemctl restart rsyslog ```
