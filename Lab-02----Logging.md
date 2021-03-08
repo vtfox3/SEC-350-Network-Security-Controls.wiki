@@ -11,12 +11,16 @@ Move this file to /etc/rsyslog.d/ file folder ``` sudo mv 03-sec350.conf /etc/rs
 #### NOTE: SELinux may be acting up, as it did for me in both the lab and the assessment. To fix remote-syslog not showing up on log:
 ```
 sudo getenforce
+```
    _if the output is "enforcing" this is the issue_
-
+ 
+```
 sudo setenforce 0
 sudo service rsyslog restart
-    _check /var/log/ to see if remote-syslog is there now_
 ```
+    
+   _check /var/log/ to see if remote-syslog is there now_
+
 ### Testing logging using web01:  
 3) restart rsyslog service ``` sudo systemctl restart rsyslog ```
 4) LOG01: ``` ls -lR --color /var/log/remote-syslog/ ```
