@@ -175,6 +175,11 @@ set zone-policy zone MGMT interface eth1
 
 set firewall name LAN-to-MGMT default-action drop
 set firewall name LAN-to-MGMT enable-default-log
+
+set firewall name MGMT-to-LAN default-action drop
+set firewall name MGMT-to-LAN enable-default-log
+set firewall name MGMT-to-LAN rule 1 action accept
+
 set zone-policy zone MGMT from LAN firewall name LAN-to-MGMT
 set zone-policy zone LAN from MGMT firewall name MGMT-to-LAN
 
@@ -189,17 +194,6 @@ set firewall name LAN-to-MGMT rule 20 protocol icmp
 
 set firewall name LAN-to-MGMT rule 1 action accept
 set firewall name LAN-to-MGMT rule 1 state established enable
-
-commit
-save
-```
-**11) Create a MGMT-to-LAN rule that allows MGMT to initiate any connection**
-```
-configure
-
-set firewall name MGMT-to-LAN default-action drop
-set firewall name MGMT-to-LAN enable-default-log
-set firewall name MGMT-to-LAN rule 1 action accept
 
 commit
 save
