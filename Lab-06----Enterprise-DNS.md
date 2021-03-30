@@ -28,3 +28,8 @@
 _**Repeat the creation of reverse zones and pointers to each host for all of the zones - DMZ and LAN**_  
 
 3) Now, within network settings on mgmt01, change its DNS server to its own IP: 172.16.200.11, instead of the IP of edge01
+
+---
+
+# Edge01:
+1) 
