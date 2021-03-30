@@ -17,3 +17,8 @@
   * edge01-james --> 172.16.150.2
   * syslog01-james --> 172.16.200.10
   * btv01-james --> 172.16.150.50
+* Now right click on "Reverse Lookup Zones" and choose "New Zone"
+  * Primary zone
+  * IPv4 Reverse Lookup Zone
+  * Under "Network ID": 172.16.200.
+  * All other settings after this are defaults, continue to Finish
