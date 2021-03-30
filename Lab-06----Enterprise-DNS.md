@@ -32,7 +32,7 @@ _**Repeat the creation of reverse zones and pointers to each host for all of the
 ---
 
 # Edge01:
-1) Make a new rule for LAN-to-DMZ
+1) Make 2 new rules for LAN-to-DMZ
 ```
 configure
 set firewall name LAN-to-DMZ rule 30 action accept
@@ -41,4 +41,13 @@ set firewall name LAN-to-DMZ rule 30 destination port 22
 set firewall name LAN-to-DMZ rule 30 protocol tcp 
 commit
 save
+```
+and 
+```
+set firewall name LAN-to-DMZ rule 40 action accept
+set firewall name LAN-to-DMZ rule 40 description "DNS return"
+set firewall name LAN-to-DMZ rule 40 destination
+set firewall name LAN-to-DMZ rule 40 protocol tcp_udp
+set firewall name LAN-to-DMZ rule 40 source address 172.16.200.11
+set firewall name LAN-to-DMZ rule 40 source port 53 
 ```
