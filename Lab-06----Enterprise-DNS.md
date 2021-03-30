@@ -5,7 +5,7 @@
    * Add DNS -- default features will be applied during the set up process
 2) Once DNS is installed, it should show up below "All Servers" -- open this pane and right click the MGMT01-JAMES server and select "DNS Manager"
 * Right-click on mgmt01-james within DNS Manager, and select the top option - "Configure a DNS Server"  
-The following are the steps through the wizard. After each selection press "Next" to continue
+**The following are the steps through the wizard. After each selection press "Next" to continue**
   * Create a forward lookup zone
   * This server maintains the zone
   * 
