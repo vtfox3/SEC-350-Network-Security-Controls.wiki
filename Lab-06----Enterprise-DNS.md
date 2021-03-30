@@ -11,3 +11,4 @@
   * Zone name = sec350.local
   * Create a new file with this file name
   * Do not allow dynamic updates
+  * Yes, it should forward... + add ip of fw01/edge01 LAN interface (172.16.150.2) -- hit next then finish
