@@ -51,3 +51,11 @@ set firewall name LAN-to-DMZ rule 40 protocol tcp_udp
 set firewall name LAN-to-DMZ rule 40 source address 172.16.200.11
 set firewall name LAN-to-DMZ rule 40 source port 53 
 ```
+2) Now make a new rule for DMZ-to-LAN
+```
+set firewall name DMZ-to-LAN rule 40 action accept
+set firewall name DMZ-to-LAN rule 40 description "Outgoing DNS"
+set firewall name DMZ-to-LAN rule 40 destination address 172.16.200.11
+set firewall name DMZ-to-LAN rule 40 destination port 53
+set firewall name DMZ-to-LAN rule 40 protocol tcp_udp
+```
