@@ -12,3 +12,8 @@
   * Create a new file with this file name
   * Do not allow dynamic updates
   * Yes, it should forward... + add ip of fw01/edge01 LAN interface (172.16.150.2) -- hit next then finish
+* Right-click the sec350.local zone and select "New Host (A or AAA)" and add the following hosts:
+  * mgmt01-james --> 172.16.200.11
+  * edge01-james --> 172.16.150.2
+  * syslog01-james --> 172.16.200.10
+  * btv01-james --> 172.16.150.50
