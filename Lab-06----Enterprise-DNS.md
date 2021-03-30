@@ -59,3 +59,27 @@ set firewall name DMZ-to-LAN rule 40 destination address 172.16.200.11
 set firewall name DMZ-to-LAN rule 40 destination port 53
 set firewall name DMZ-to-LAN rule 40 protocol tcp_udp
 ```
+3) Set the services for Edge01:
+```
+set service dns forwarding domain sec350.local
+set service dns forwarding domain sec350.local server 172.16.200.11
+
+set service ssh listen-address 10.0.17.120
+set service ssh listen-address 10.0.17.150
+set service ssh port 22
+```
+# FW-MGMT
+1) Make a new rule for LAN-to-MGMT
+```
+set firewall name LAN-to-MGMT rule 40 action accept
+set firewall name LAN-to-MGMT rule 40 description "Outgoing DNS"
+set firewall name LAN-to-MGMT rule 40 destination address 172.16.200.11
+set firewall name LAN-to-MGMT rule 40 destination port 53
+set firewall name LAN-to-MGMT rule 40 protocol tcp_udp
+```
+2) Set the services for FW-MGMT
+```
+set service dns forwarding domain sec350.local
+set service dns forwarding domain sec350.local server 172.16.200.11 
+set service dns forwarding listen-address 172.16.150.5
+```
