@@ -23,4 +23,4 @@
   * Under "Network ID": 172.16.200.
   * All other settings after this are defaults, continue to Finish
 * Select the dropdown for Reverse Lookup Zones --> and select the folder within it --> right-click within the folder and choose New Pointer (PTR)...
-  * Add pointers for syslog01 and mgmt01 as they are both in the .200 zone. Example: (Host IP Address: 172.16.200.11) (Host name: mgmt01-james.sec350.local) 
+  * Add pointers for syslog01 and mgmt01 as they are both in the .200 zone. **Example:** (Host IP Address: 172.16.200.11) (Host name: mgmt01-james.sec350.local) 
