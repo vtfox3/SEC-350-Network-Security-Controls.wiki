@@ -23,5 +23,6 @@
   * Under "Network ID": 172.16.200.
   * All other settings after this are defaults, continue to Finish
 * Select the dropdown for Reverse Lookup Zones --> and select the folder within it --> right-click within the folder and choose New Pointer (PTR)...
-  * Add pointers for syslog01 and mgmt01 as they are both in the .200 zone. **Example:** (Host IP Address: 172.16.200.11) (Host name: mgmt01-james.sec350.local) -- host name is the fully qualified domain name so it has to include ".sec350.local"  
+  * Add pointers for syslog01 and mgmt01 as they are both in the .200 zone. **Example:** (Host IP Address: 172.16.200.11) (Host name: mgmt01-james.sec350.local) -- host name is the fully qualified domain name so it has to include ".sec350.local" 
+ 
 _**Repeat the creation of reverse zones and pointers to each host for all of the zones - DMZ and LAN**_
