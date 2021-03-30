@@ -26,4 +26,5 @@
   * Add pointers for syslog01 and mgmt01 as they are both in the .200 zone. **Example:** (Host IP Address: 172.16.200.11) (Host name: mgmt01-james.sec350.local) -- host name is the fully qualified domain name so it has to include ".sec350.local" 
  
 _**Repeat the creation of reverse zones and pointers to each host for all of the zones - DMZ and LAN**_  
+
 3) Now, within network settings on mgmt01, change its DNS server to its own IP: 172.16.200.11, instead of the IP of edge01
