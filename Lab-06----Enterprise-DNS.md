@@ -22,3 +22,4 @@
   * IPv4 Reverse Lookup Zone
   * Under "Network ID": 172.16.200.
   * All other settings after this are defaults, continue to Finish
+* Select the dropdown for Reverse Lookup Zones --> and select the folder within it --> right-click within the folder and choose New Pointer (PTR)...
