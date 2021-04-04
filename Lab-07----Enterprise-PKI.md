@@ -8,4 +8,4 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 * Eth0 == MGMT
 2) Provide the IP 172.16.200.12/28 (255.255.255.240 subnet) to this machine
 3) Set the hostname to ca-james
-
+4) Create a named user and give them root privileges ``` useradd james ``` ``` passwd james _password_ ``` ``` usermod -aG wheel james ```
