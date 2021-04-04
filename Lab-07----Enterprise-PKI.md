@@ -10,4 +10,4 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 3) Set the gateway to 172.16.200.2 and the DNS server to 172.16.200.11
 3) Set the hostname to ca-james
 4) Create a named user and give them root privileges ``` useradd james ``` ``` passwd james _password_ ``` ``` usermod -aG wheel james ```
-5) Disable root from remote login: ``` sudo vi /etc/ssh/sshd_config ``` and change "permit root login yes" to "permit root login no", then add/ modify the line ``` AllowUsers james ```
+5) Disable root from remote login: ``` sudo vi /etc/ssh/sshd_config ``` and change "#PermitRootLogin yes" to "PermitRootLogin no", then add/ modify the line ``` AllowUsers james ```
