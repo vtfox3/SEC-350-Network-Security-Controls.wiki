@@ -13,4 +13,7 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 5) Disable root from remote login: ``` sudo vi /etc/ssh/sshd_config ``` and change "#PermitRootLogin yes" to "PermitRootLogin no", then add/ modify the line ``` AllowUsers james ```
 
 # FW-MGMT:
-1) Allow SRV01 to SSH to DMZ machines 
+1) Allow SRV01 to SSH to DMZ machines using the following rule:
+```
+
+```
