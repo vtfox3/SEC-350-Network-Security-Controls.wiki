@@ -10,6 +10,7 @@ Welcome to my SEC-350-Network-Security-Controls wiki!
 [[Lab 04 -- Network Firewalls 1]]  
 [[Lab 05 -- Firewalls 2 and Web Proxies]]  
 [[Lab 06 -- Enterprise DNS]]  
+[[Lab 07 -- Enterprise PKI]]  
  
 ---
 ## Assessment Guides:  
