@@ -16,11 +16,11 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 1) Allow SRV01 to SSH to DMZ machines by creating a rule that allows SSH from LAN to MGMT:
 ```
 configure
-set firewall name LAN-to-MGMT rule 50 action accept
-set firewall name LAN-to-MGMT rule 50 description "SSH from LAN to MGMT"
-set firewall name LAN-to-MGMT rule 50 destination address 172.16.200.12
-set firewall name LAN-to-MGMT rule 50 destination port 22
-set firewall name LAN-to-MGMT rule 50 protocol tcp 
+set firewall name DMZ-to-MGMT rule 10 action accept
+set firewall name DMZ-to-MGMT rule 10 description "SSH from DMZ to MGMT"
+set firewall name DMZ-to-MGMT rule 10 destination address 172.16.200.11
+set firewall name DMZ-to-MGMT rule 10 destination port 22
+set firewall name DMZ-to-MGMT rule 10 protocol tcp 
 commit
 save
 ```
