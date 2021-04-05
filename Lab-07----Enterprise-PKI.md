@@ -12,6 +12,11 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 4) Create a named user and give them root privileges ``` useradd james ``` ``` passwd james _password_ ``` ``` usermod -aG wheel james ```
 5) Disable root from remote login: ``` sudo vi /etc/ssh/sshd_config ``` and change "#PermitRootLogin yes" to "PermitRootLogin no", then add/ modify the line ``` AllowUsers james ```
 
+# Edge01:
+1) Set firewall rules to allow udp and icmp to syslog
+```
+_change the addresses in rule 10, 15, and 30 of DMZ-to-LAN to the ip of syslog01 -- 172.16.200.10_
+```
 # FW-MGMT:
 
 1) Create NAT rules that will for DMZ-to-MGMT
@@ -28,3 +33,4 @@ save
 ```
 set service DNS forwarding listen-address 172.16.200.10
 ```
+
