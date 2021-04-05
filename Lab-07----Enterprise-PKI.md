@@ -17,7 +17,7 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 ```
 change the addresses in rule 10, 15, and 40 of DMZ-to-LAN to the ip of syslog01 -- 172.16.200.10
 ```
-3) Add two new rules for DMZ-to-LAN
+2) Add two new rules for DMZ-to-LAN
 ```
 set firewall name DMZ-to-LAN rule 45 action accept
 set firewall name DMZ-to-LAN rule 45 destination port 54
@@ -27,6 +27,20 @@ set firewall name DMZ-to-LAN rule 50 action accept
 set firewall name DMZ-to-LAN rule 50 destination address 172.16.50.5
 set firewall name DMZ-to-LAN rule 50 destination port 443
 set firewall name DMZ-to-LAN rule 50 protocol tcp_udp
+```
+3) Add rule 5 to DMZ-to-WAN 
+```
+set firewall name DMZ-to-WAN rule 5 action accept
+set firewall name DMZ-to-WAN rule 5 destination address 172.16.50.5
+set firewall name DMZ-to-WAN rule 5 destination port 80
+set firewall name DMZ-to-WAN rule 5 protocol tcp
+```
+4) Add rule 50 to LAN-to-DMZ
+```
+set firewall name LAN-to-DMZ rule 50 action accept
+set firewall name LAN-to-DMZ rule 50 destination address 172.16.50.5
+set firewall name LAN-to-DMZ rule 50 destination port 443
+set firewall name LAN-to-DMZ rule 50 protocol tcp_udp
 ```
 # FW-MGMT:
 
