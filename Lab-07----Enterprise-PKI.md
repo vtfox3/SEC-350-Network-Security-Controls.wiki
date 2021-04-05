@@ -20,8 +20,8 @@ change the addresses in rule 10, 15, and 40 of DMZ-to-LAN to the ip of syslog01 
 3) Add two new rules for DMZ-to-LAN
 ```
 set firewall name DMZ-to-LAN rule 45 action accept
-set firewall name DMZ-to-LAN destination port 54
-set firewall name DMZ-to-LAN protocol tcp_udp
+set firewall name DMZ-to-LAN rule 45 destination port 54
+set firewall name DMZ-to-LAN rule 45 protocol tcp_udp
 
 set firewall name DMZ-to-LAN rule 50 action accept
 set firewall name DMZ-to-LAN rule 50 destination address 172.16.50.5
