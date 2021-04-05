@@ -15,7 +15,7 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 # Edge01:
 1) Set firewall rules to allow udp and icmp to syslog
 ```
-_change the addresses in rule 10, 15, and 30 of DMZ-to-LAN to the ip of syslog01 -- 172.16.200.10_
+change the addresses in rule 10, 15, and 30 of DMZ-to-LAN to the ip of syslog01 -- 172.16.200.10
 ```
 # FW-MGMT:
 
