@@ -18,7 +18,7 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 configure
 set firewall name DMZ-to-MGMT rule 10 action accept
 set firewall name DMZ-to-MGMT rule 10 description "SSH from DMZ to MGMT"
-set firewall name DMZ-to-MGMT rule 10 destination address 172.16.200.11
+set firewall name DMZ-to-MGMT rule 10 destination address 172.16.200.10
 set firewall name DMZ-to-MGMT rule 10 destination port 22
 set firewall name DMZ-to-MGMT rule 10 protocol tcp 
 commit
@@ -29,12 +29,12 @@ save
 configure
 set nat source rule 15 description “NAT FROM DMZ to MGMT”
 set nat source rule 15 outbound-interface eth0
-set nat source rule 15 source address 172.16.200.11
+set nat source rule 15 source address 172.16.200.10
 set nat source rule 15 translation address masquerade
 commit
 save
 ```
 3) Configure DNS forwarding
 ```
-set service DNS forwarding listen-address 172.16.200.11
+set service DNS forwarding listen-address 172.16.200.10
 ```
