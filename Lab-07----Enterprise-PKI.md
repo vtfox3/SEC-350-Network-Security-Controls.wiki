@@ -24,3 +24,17 @@ set firewall name LAN-to-MGMT rule 50 protocol tcp
 commit
 save
 ```
+2) Create NAT rules that will for DMZ-to-MGMT
+```
+configure
+set nat source rule 15 description “NAT FROM DMZ to MGMT”
+set nat source rule 15 outbound-interface eth0
+set nat source rule 15 source address 172.16.200.11
+set nat source rule 15 translation address masquerade
+commit
+save
+```
+3) Configure DNS forwarding
+```
+set service DNS forwarding listen-address 172.16.200.11
+```
