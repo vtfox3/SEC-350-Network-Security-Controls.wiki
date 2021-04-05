@@ -13,18 +13,8 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 5) Disable root from remote login: ``` sudo vi /etc/ssh/sshd_config ``` and change "#PermitRootLogin yes" to "PermitRootLogin no", then add/ modify the line ``` AllowUsers james ```
 
 # FW-MGMT:
-1) Allow SRV01 to SSH to DMZ machines by creating a rule that allows SSH from LAN to MGMT:
-```
-configure
-set firewall name DMZ-to-MGMT rule 10 action accept
-set firewall name DMZ-to-MGMT rule 10 description "SSH from DMZ to MGMT"
-set firewall name DMZ-to-MGMT rule 10 destination address 172.16.200.10
-set firewall name DMZ-to-MGMT rule 10 destination port 22
-set firewall name DMZ-to-MGMT rule 10 protocol tcp 
-commit
-save
-```
-2) Create NAT rules that will for DMZ-to-MGMT
+
+1) Create NAT rules that will for DMZ-to-MGMT
 ```
 configure
 set nat source rule 15 description “NAT FROM DMZ to MGMT”
@@ -34,7 +24,7 @@ set nat source rule 15 translation address masquerade
 commit
 save
 ```
-3) Configure DNS forwarding
+2) Configure DNS forwarding
 ```
 set service DNS forwarding listen-address 172.16.200.10
 ```
