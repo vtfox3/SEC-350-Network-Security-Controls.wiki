@@ -174,3 +174,15 @@ or follow this link: https://www.snel.com/support/install-chrome-in-windows-serv
 ```
 172.16.50.5 web01-james
 ```
+You should now be able to access https://web01-james/ from serv01
+
+## CA config
+1) ``` sudo vi /etc/ssh/sshd_config ``` and uncomment "PermitRootLogin yes" and change it to "no" 
+2) below that, add the line ``` AllowUsers James ``` I believe I did this in an earlier lab but still
+3) uncomment "Port 22" and add ``` Port 2022 ``` below it as well
+4) Outside of sshd_config, edit firewall settings
+```
+sudo firewall-cmd --add-port=2022/tcp --permanent
+sudo firewall-cmd --reload
+sudo systemctl restart sshd
+```
