@@ -3,7 +3,7 @@
 ## FW-MGMT:
 The lab says to configure this - but we already did this configuration previously. See [[Lab 06 -- Enterprise DNS]] for details. 
 
-# CA:
+## CA:
 In Vcenter, there's a new machine called "CA" -- this will be our certificate authority machine. This machine is running CentOS 7. 
 ### Setup of CA:
 1) Ensure the network adapter are properly set so it reflects the following:
