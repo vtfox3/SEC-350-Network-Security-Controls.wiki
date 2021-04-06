@@ -114,3 +114,7 @@ on CA machine, move the web01.csr file to /etc/pki/CA/newcerts
 openssl ca -in web01.csr -out web01.cert
 ```
 now copy the cert to /home/james/ and delete all lines prior to ---BEGIN CERTIFICATE--- using VI
+4) now scp web01.cert to srv01
+```
+scp james@172.16.200.12 /home/james/web01.cert .
+```
