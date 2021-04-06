@@ -86,4 +86,9 @@ openssl rsa -in web01.secure.key -out web01.key
 [enter that passphrase you just created, useful wasn't it?]
 ```
 If you type "ls -l" you'll see both keys.  
-So that key that you just made - the one without the password, is the private key, and should never leave the web01 machine, and needs to be protected by access controls so not just anyone can access it.
+
+3) create a certificate signing request - CSR - that will be sent to your CA
+```
+openssl req -new -key web01.key -out web01.csr
+[Enter all of the same info as when you created the key (country, state etc.) except for the common name, which will be "web01-james" isntead]
+```
