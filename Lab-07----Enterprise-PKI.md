@@ -167,3 +167,6 @@ $LocalTempDir = $env:TEMP; $ChromeInstaller = "ChromeInstaller.exe"; (new-object
 
 ```
 or follow this link: https://www.snel.com/support/install-chrome-in-windows-server/
+8) on both mgmt01 and srv01, in the windows control panel search "manage computer certificates" 
+* click "trusted root certification authority" --> right-click "certificates" --> "all tasks" --> import : import cacert.pem from browse, make sure to search by all file types in the bottom right
+* all the rest of the settings are default. next until finish
