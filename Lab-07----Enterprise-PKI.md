@@ -170,3 +170,7 @@ or follow this link: https://www.snel.com/support/install-chrome-in-windows-serv
 8) on both mgmt01 and srv01, in the windows control panel search "manage computer certificates" 
 * click "trusted root certification authority" --> right-click "certificates" --> "all tasks" --> import : import cacert.pem from browse, make sure to search by all file types in the bottom right
 * all the rest of the settings are default. next until finish
+* On both machines, edit C:\Windows\System32\drivers\etc\hosts and add:
+```
+172.16.50.5 web01-james
+```
