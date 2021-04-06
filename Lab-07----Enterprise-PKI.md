@@ -73,3 +73,14 @@ set firewall name LAN-to-MGMT rule 50 protocol tcp
 [Common Name] ca-james
 ```
 ## Web01
+SSH into named user (james) Web01 from SRV01 via powershell - this is possible due to the firewall rules you put in place earlier
+1) create a private key with passphrase for web01
+```
+openssl genrsa -aes257 -out web01.secure.key
+[enter passphrase of your choosing for this key]
+2) now, remove that passphrase :) are you happy your time was wasted??? no? good.
+```
+openssl rsa -in web01.secure.key -out web01.key
+[enter that passphrase you just created, useful wasn't it?]
+```
+```
