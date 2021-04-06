@@ -1,7 +1,7 @@
 # Startup:
 
 ## FW-MGMT:
-The lab says to configure this - but we already did this configuration previously. See [[Lab 06 -- Enterprise DNS]] for details. 
+See [[Lab 06 -- Enterprise DNS]] for details of previous config. 
 
 ## CA:
 In Vcenter, there's a new machine called "CA" -- this will be our certificate authority machine. This machine is running CentOS 7. 
