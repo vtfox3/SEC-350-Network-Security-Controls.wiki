@@ -60,4 +60,13 @@ set firewall name LAN-to-MGMT rule 50 protocol tcp
 
 # Creating a Certificate Authority on CA01!
 1) traverse to /etc/pki/tls/misc as a root user
-2) do the following:
+2) do the following: 
+```
+./CA -newca
+[hit enter]
+[enter a PEM passphrase of your choosing]
+[For Country name, state, and city you know what to put]
+[Organizaiton name] Champlain College
+[Organizational Unit Name] SEC350
+[Common Name] ca-james
+```
