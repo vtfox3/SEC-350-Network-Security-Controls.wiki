@@ -92,3 +92,7 @@ If you type "ls -l" you'll see both keys.
 openssl req -new -key web01.key -out web01.csr
 [Enter all of the same info as when you created the key (country, state etc.) except for the common name, which will be "web01-james" isntead]
 ```
+Both the csr and private keys are encoded, to decode using openssl do the following - not necessary to this lab, just cool
+```
+openssl req -in web01.csr -noout -text
+```
