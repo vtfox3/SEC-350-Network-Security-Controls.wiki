@@ -112,6 +112,4 @@ on CA machine, move the web01.csr file to /etc/pki/CA/newcerts
 3) on CA, you can now sign the cert using the following syntax:
 ```
 openssl ca -in web01.csr -out web01.cert
-[sign the certificate?] y
-[commit] y
 ```
