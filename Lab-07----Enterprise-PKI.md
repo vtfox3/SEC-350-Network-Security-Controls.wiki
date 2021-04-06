@@ -118,7 +118,7 @@ now copy the cert to /home/james/ and delete all lines prior to ---BEGIN CERTIFI
 ```
 scp james@172.16.200.12:/home/james/web01.cert .
 ```
-5) and scp the cert from srv01 to web01
+5) and scp the cert from srv01 to web01 -- do this from powershell on srv01
 ```
 scp web01.cert james@172.16.50.5:
 ```
