@@ -33,7 +33,6 @@ set firewall name DMZ-to-LAN rule 50 protocol tcp_udp
 3) Add rule 5 to DMZ-to-WAN 
 ```
 set firewall name DMZ-to-WAN rule 5 action accept
-set firewall name DMZ-to-WAN rule 5 destination address 172.16.50.5
 set firewall name DMZ-to-WAN rule 5 destination port 80
 set firewall name DMZ-to-WAN rule 5 protocol tcp
 ```
