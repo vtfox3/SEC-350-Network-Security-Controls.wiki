@@ -104,3 +104,7 @@ Make a new folder within ./Documents/ titled "certs" or something like that
 ```
 scp james@172.16.50.5:/home/james/web01.csr .
 ```
+2) now scp that .csr file from srv01 to CA
+```
+scp web01.csr james@172.16.200.12:
+```
