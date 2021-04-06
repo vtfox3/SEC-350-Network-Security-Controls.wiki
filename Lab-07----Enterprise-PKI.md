@@ -122,3 +122,8 @@ scp james@172.16.200.12:/home/james/web01.cert .
 ```
 scp web01.cert james@172.16.50.5:
 ```
+6) Back on CA, copy cacert.pem to /home/james/
+```
+*from /home/james # cp/etc/pki/CA/cacert.pem .
+vi cacert.pem --> delete all lines leading up to ---BEGIN CERTIFICATE---
+```
