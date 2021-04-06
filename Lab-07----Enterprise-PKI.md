@@ -133,3 +133,7 @@ scp james@172.16.200.12:/home/james/cacert.pem .
 
 scp cacert.pem james@172.16.50.5:
 ```
+8) From web01 you can examine the cacert.pem file using the following:
+```
+openssl x509 -in cacert.pem -noout -text
+```
