@@ -58,7 +58,7 @@ save
 ```
 set service DNS forwarding listen-address 172.16.200.10
 ```
-Add a rule to LAN-to-MGMT to allow for SSH from LAN
+3) Add a rule to LAN-to-MGMT to allow for SSH from LAN
 ```
 set firewall name LAN-to-MGMT rule 50 action accept
 set firewall name LAN-to-MGMT rule 50 description "SSH from LAN to MGMT"
