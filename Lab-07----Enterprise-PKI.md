@@ -127,3 +127,9 @@ scp web01.cert james@172.16.50.5:
 *from /home/james # cp/etc/pki/CA/cacert.pem .
 vi cacert.pem --> delete all lines leading up to ---BEGIN CERTIFICATE---
 ```
+7) now copy cacert.pem to srv01 then from srv01 to web01 -- do this all on srv01
+```
+scp james@172.16.200.12:/home/james/cacert.pem .
+
+scp cacert.pem james@172.16.50.5:
+```
