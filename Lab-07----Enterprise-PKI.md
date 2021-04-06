@@ -144,3 +144,9 @@ openssl x509 -in cacert.pem -noout -text
 ```
 sudo cp cacert.pem web01.cert web01.key /etc/httpd/ssl/
 ```
+4) change the permissions of the ssl directory
+```
+sudo chown -R root:apache /etc/httpd/ssl
+sudo chmod 640 /etc/httpd/ssl/*
+sudo ls -l /etc/httpd/ssl/
+```
