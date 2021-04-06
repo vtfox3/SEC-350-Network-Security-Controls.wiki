@@ -108,3 +108,4 @@ scp james@172.16.50.5:/home/james/web01.csr .
 ```
 scp web01.csr james@172.16.200.12:
 ```
+on CA machine, move the web01.csr file to /etc/pki/CA/newcerts
