@@ -155,3 +155,15 @@ SSLCertificateFile /etc/httpd/ssl/web01.cert
 SSLCertificateKeyFile /etc/httpd/ssl/web01.key
 SSLCertificateChainFile /etc/httpd/ssl/cacert.pem -- this one needs to be uncommented first
 ```
+6) now we have to allow https through web01's firewall:
+```
+sudo firewall-cmd --zone=public --add-servic=http --permanent
+sudo firewall-cmd --zone=public --add-servic=https --permanent
+sudo firewall-cmd --reload
+```
+7) Now here's the tricky part: you've gotta get cacert.pem onto mgmt machine, the easiest way to do so is to download chrome via powershell on both srv01 and mgmt01, upload cacert.pem to your google drive from srv01, and download it from your drive onto mgmt01. To download chrome using powershell:
+```
+$LocalTempDir = $env:TEMP; $ChromeInstaller = "ChromeInstaller.exe"; (new-object    System.Net.WebClient).DownloadFile('http://dl.google.com/chrome/install/375.126/chrome_installer.exe', "$LocalTempDir\$ChromeInstaller"); & "$LocalTempDir\$ChromeInstaller" /silent /install; $Process2Monitor =  "ChromeInstaller"; Do { $ProcessesFound = Get-Process | ?{$Process2Monitor -contains $_.Name} | Select-Object -ExpandProperty Name; If ($ProcessesFound) { "Still running: $($ProcessesFound -join ', ')" | Write-Host; Start-Sleep -Seconds 2 } else { rm "$LocalTempDir\$ChromeInstaller" -ErrorAction SilentlyContinue -Verbose } } Until (!$ProcessesFound)
+
+```
+or follow this link: https://www.snel.com/support/install-chrome-in-windows-server/
