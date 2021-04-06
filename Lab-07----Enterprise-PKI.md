@@ -57,3 +57,7 @@ set firewall name LAN-to-MGMT rule 50 destination address 172.16.200.12
 set firewall name LAN-to-MGMT rule 50 destination port 22
 set firewall name LAN-to-MGMT rule 50 protocol tcp
 ```
+
+# Creating a Certificate Authority on CA01!
+1) traverse to /etc/pki/tls/misc as a root user
+2) do the following:
