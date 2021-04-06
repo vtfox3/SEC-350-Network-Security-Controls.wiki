@@ -150,6 +150,8 @@ sudo chmod 640 /etc/httpd/ssl/*
 sudo ls -l /etc/httpd/ssl/
 ```
 5) Within /etc/httpd/conf.d/ ``` sudo vi ``` "ssl.conf" and change the lines:  
+```
 SSLCertificateFile /etc/httpd/ssl/web01.cert
 SSLCertificateKeyFile /etc/httpd/ssl/web01.key
 SSLCertificateChainFile /etc/httpd/ssl/cacert.pem -- this one needs to be uncommented first
+```
