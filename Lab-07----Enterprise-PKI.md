@@ -1,4 +1,6 @@
-# FW-MGMT:
+# Startup:
+
+## FW-MGMT:
 The lab says to configure this - but we already did this configuration previously. See [[Lab 06 -- Enterprise DNS]] for details. 
 
 # CA:
@@ -12,7 +14,7 @@ In Vcenter, there's a new machine called "CA" -- this will be our certificate au
 4) Create a named user and give them root privileges ``` useradd james ``` ``` passwd james _password_ ``` ``` usermod -aG wheel james ```
 5) Disable root from remote login: ``` sudo vi /etc/ssh/sshd_config ``` and change "#PermitRootLogin yes" to "PermitRootLogin no", then add/ modify the line ``` AllowUsers james ```
 
-# Edge01:
+## Edge01:
 1) Set firewall rules to allow udp and icmp to syslog
 ```
 change the addresses in rule 10, 15, and 40 of DMZ-to-LAN to the ip of syslog01 -- 172.16.200.10
@@ -42,7 +44,7 @@ set firewall name LAN-to-DMZ rule 50 destination address 172.16.50.5
 set firewall name LAN-to-DMZ rule 50 destination port 443
 set firewall name LAN-to-DMZ rule 50 protocol tcp_udp
 ```
-# FW-MGMT:
+## FW-MGMT:
 
 
 2) Configure DNS forwarding
@@ -70,3 +72,4 @@ set firewall name LAN-to-MGMT rule 50 protocol tcp
 [Organizational Unit Name] SEC350
 [Common Name] ca-james
 ```
+## Web01
