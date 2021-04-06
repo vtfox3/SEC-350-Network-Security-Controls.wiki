@@ -113,3 +113,4 @@ on CA machine, move the web01.csr file to /etc/pki/CA/newcerts
 ```
 openssl ca -in web01.csr -out web01.cert
 ```
+now copy the cert to /home/james/ and delete all lines prior to ---BEGIN CERTIFICATE--- using VI
