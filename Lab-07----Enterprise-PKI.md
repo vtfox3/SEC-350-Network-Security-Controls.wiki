@@ -137,3 +137,10 @@ scp cacert.pem james@172.16.50.5:
 ```
 openssl x509 -in cacert.pem -noout -text
 ```
+# Web01 ssl
+1) as a sudo user, install mod_ssl
+2) as named user, make a directory /etc/httpd/ssl
+3) copy all certs from ~ to /ssl/ directory
+```
+sudo cp cacert.pem web01.cert web01.key /etc/httpd/ssl/
+```
