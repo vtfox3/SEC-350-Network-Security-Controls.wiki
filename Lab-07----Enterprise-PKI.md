@@ -96,3 +96,11 @@ Both the csr and private keys are encoded, to decode using openssl do the follow
 ```
 openssl req -in web01.csr -noout -text
 ```
+
+## Signing the CSR
+Exit the SSH to web01  
+Make a new folder within ./Documents/ titled "certs" or something like that
+1) use scp to pull the web01.csr onto srv01
+```
+scp james@172.16.50.5:/home/james/web01.csr .
+```
