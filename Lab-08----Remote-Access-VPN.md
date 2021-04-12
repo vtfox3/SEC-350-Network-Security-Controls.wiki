@@ -1,0 +1,1 @@
+Before beginning this, ensure AD DS is installed on mgmt01. If you don't remember how to do this, refer to [[WALKTHROUGH2]] 
