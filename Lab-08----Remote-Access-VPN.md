@@ -1,1 +1,1 @@
-Before beginning this, ensure AD DS is installed on mgmt01. If you don't remember how to do this, refer to https://github.com/vtfox3/tech-journal/wiki/9-1-2019-lab-2-ADDS 
+Before beginning this, ensure AD DS is installed on mgmt01. If you don't remember how to do this, refer to tech journal entry: https://github.com/vtfox3/tech-journal/wiki/9-1-2019-lab-2-ADDS . For step-by-step walkthrough click "WALKTHROUGH2" at the bottom of that page.
