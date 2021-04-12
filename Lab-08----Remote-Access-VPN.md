@@ -1,6 +1,6 @@
 Before beginning this, ensure AD DS is installed on mgmt01. If you don't remember how to do this, refer to tech journal entry: https://github.com/vtfox3/tech-journal/wiki/9-1-2019-lab-2-ADDS . For step-by-step walkthrough click "WALKTHROUGH2" at the bottom of that page.  
   
-**Before continuing make sure you have the following: ** 
+**Before continuing make sure you have the following:** 
 * A and PTR records for all systems on the network -- this should have been completed previously
 * two new users created through AD DS -- can either be in the \users\ folder of active directory or within a new OU under the sec350.local domain
 
