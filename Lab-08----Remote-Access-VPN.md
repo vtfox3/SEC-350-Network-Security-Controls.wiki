@@ -46,4 +46,10 @@ edge01-james
 james.fox@mymail.champlain.edu
 ```
 Refer to this lab if you need more assistance creating these files: https://github.com/vtfox3/SEC-350-Network-Security-Controls/wiki/Lab-07----Enterprise-PKI 
-5. 
+5. Now transfer the csr file from edge01 to your newcerts directory on CA. The directions say to scp but I couldn't get that to work for some reason, so here's how I fixed that:  
+* cat edge01-james.csr file and highlight the contents of the file -- now right-click to copy
+* Open another instance of powershell on srv01, ssh into james@ca-james.sec350.local
+ * cd newcerts directory
+ * vi edge01-james.csr to make a new file
+ * right-click within this file to paste the contents of the file from edge01
+ * save and exit 
