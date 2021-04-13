@@ -53,3 +53,7 @@ Refer to this lab if you need more assistance creating these files: https://gith
   * vi edge01-james.csr to make a new file
   * right-click within this file to paste the contents of the file from edge01
   * save and exit 
+6. On CA sign the edge01-james.csr file to make it a certificate
+```
+[root@ca-james newcerts]# openssl ca -in edge01-james.csr -out edge01-james.cert
+```
