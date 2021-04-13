@@ -22,5 +22,5 @@ vyos@edge01-james# save
 ```
 3. SSH into edge01 from SRV01 via powershell
 ```
-PS C:\Users\Administrator> ssh vyos@edge01-james
++ PS C:\Users\Administrator> ssh vyos@edge01-james
 ```
