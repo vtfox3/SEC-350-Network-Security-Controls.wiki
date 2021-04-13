@@ -8,9 +8,9 @@ Before beginning this, ensure AD DS is installed on mgmt01. If you don't remembe
 ## On CA:
 1. Create an empty Certificate Revocation List (CRL):
 ```
-cd /etc/pki/
-echo 1000 > CA/crlnumber
-openssl ca -gencrl
+[root@ca-james ~] cd /etc/pki/
+[root@ca-james ~] echo 1000 > CA/crlnumber
+[root@ca-james ~] openssl ca -gencrl
 ```
 2. Enable SSH access to edge01
 ```
