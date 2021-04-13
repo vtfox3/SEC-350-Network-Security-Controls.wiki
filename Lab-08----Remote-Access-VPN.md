@@ -24,3 +24,13 @@ vyos@edge01-james# save
 ```diff
 + PS C:\Users\Administrator> ssh vyos@edge01-james
 ```
+4. Now create a new key and csr on edge01
+```
+vyos@edge01-james# sudo -i
+vyos@edge01-james# pwd
+/root
+vyos@edge01-james# mkdir cert; cd cert
+vyos@edge01-james:~/cert# pwd
+/root/cert
+vyos@edge01-james:~/cert# openssl req -new -newkey rsa:2048 -nodes -keyout fw01-james.key -out fw01-james.csr
+```
