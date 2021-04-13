@@ -33,5 +33,17 @@ vyos@edge01-james# mkdir cert; cd cert
 vyos@edge01-james:~/cert# pwd
 /root/cert
 vyos@edge01-james:~/cert# openssl req -new -newkey rsa:2048 -nodes -keyout fw01-james.key -out fw01-james.csr
+
+
+Enter the following for the info incorporated into the certificate request:
+
+US
+Vermont
+Burlington
+Champlain College
+SEC350
+edge01-james
+james.fox@mymail.champlain.edu
 ```
 Refer to this lab if you need more assistance creating these files: https://github.com/vtfox3/SEC-350-Network-Security-Controls/wiki/Lab-07----Enterprise-PKI 
+5. 
