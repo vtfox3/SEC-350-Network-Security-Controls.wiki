@@ -2,5 +2,7 @@ Before beginning this, ensure AD DS is installed on mgmt01. If you don't remembe
   
 **Before continuing make sure you have the following:** 
 * A and PTR records for all systems on the network -- this should have been completed previously
-* two new users created through AD DS -- can either be in the \users\ folder of active directory or within a new OU under the sec350.local domain
+* two new users created through AD DS -- can either be in the \users\ folder of active directory or within a new OU under the sec350.local domain -- one named user and one admin user that's part of the Domain Admins group
+
+# Open VPN:
 
