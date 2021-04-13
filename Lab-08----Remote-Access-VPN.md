@@ -20,4 +20,3 @@ vyos@edge01-james# commit
 [edit]
 vyos@edge01-james# save
 ```
-```
