@@ -57,3 +57,4 @@ Refer to this lab if you need more assistance creating these files: https://gith
 ```
 [root@ca-james newcerts]# openssl ca -in edge01-james.csr -out edge01-james.cert
 ```
+Now transfer the contents of edge01-james.cert back to edge01 by copy-pasting into a new file named edge01-james.cert on edge01 machine (inverse of the process above)
