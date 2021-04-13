@@ -5,4 +5,19 @@ Before beginning this, ensure AD DS is installed on mgmt01. If you don't remembe
 * two new users created through AD DS -- can either be in the \users\ folder of active directory or within a new OU under the sec350.local domain -- one named user and one admin user that's part of the Domain Admins group
 
 # Open VPN:
-
+## On CA:
+1. Create an empty Certificate Revocation List (CRL):
+```
+cd /etc/pki/
+echo 1000 > CA/crlnumber
+openssl ca -gencrl
+```
+2. Enable SSH access to edge01
+```
+vyos@edge01-james# set service ssh listen-adderess 172.16.150.2
+[edit]
+vyos@edge01-james# commit
+[edit]
+vyos@edge01-james# save
+```
+```
