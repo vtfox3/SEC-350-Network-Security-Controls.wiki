@@ -63,4 +63,5 @@ Now transfer the contents of edge01-james.cert back to edge01 by copy-pasting in
 root@edge01-james:~/cert# openssl dhparam -out dh2048.pem 2048
 ```
 This takes quite a long time to complete, so take a nap or something  
+
 8. Copy cacert.pem, dh2048.pem, edge01-james.cert, edge01-james.key to /config/auth
