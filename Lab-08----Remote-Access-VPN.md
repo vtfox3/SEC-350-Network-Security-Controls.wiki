@@ -58,3 +58,7 @@ Refer to this lab if you need more assistance creating these files: https://gith
 [root@ca-james newcerts]# openssl ca -in edge01-james.csr -out edge01-james.cert
 ```
 Now transfer the contents of edge01-james.cert back to edge01 by copy-pasting into a new file named edge01-james.cert on edge01 machine (inverse of the process above)
+7. On edge01 within /root/cert create a file containing cryptographic parameters for OpenVPN:
+```
+root@edge01-james:~/cert# openssl dhparam -out dh2048.pem 2048
+```
