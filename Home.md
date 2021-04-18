@@ -12,6 +12,7 @@ Welcome to my SEC-350-Network-Security-Controls wiki!
 [[Lab 06 -- Enterprise DNS]]  
 [[Lab 07 -- Enterprise PKI]]  
 [[Lab 08 -- Remote Access VPN]]  
+[[Lab 09 -- Threat Hunting with Zeek]]  
  
 ---
 ## Assessment Guides:  
