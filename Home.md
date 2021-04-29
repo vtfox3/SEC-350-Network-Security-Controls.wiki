@@ -17,3 +17,7 @@ Welcome to my SEC-350-Network-Security-Controls wiki!
 ---
 ## Assessment Guides:  
 [[Assessment #1]]
+
+---
+## Final Project:
+[[Detecting FTP attacks with SNORT]]  
