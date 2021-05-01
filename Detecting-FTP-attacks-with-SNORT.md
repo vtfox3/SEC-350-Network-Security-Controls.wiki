@@ -6,7 +6,9 @@
 * Install Web Server IIS on SRV01 using Server Manager
 * Install FTP server using Server Manager 
 * Install FileZilla to use to test that FTP works
-  
+
+---
+## Installing SNORT and peripherals:  
 * make sure you have a text editor installed
 * install Snort from www.snort.org -- create an account so you can install the rules that correspond with the version of snort you're installing
 * install npcap from www.nmap.org/npcap
