@@ -17,6 +17,6 @@
 ---
 ## Configuring SNORT
 * Configure the snort.conf in /snort/etc:
-** Set HOME_NET (line 45) to the local IP - in our case, 172.16.150.5
-** Set EXTERNAL_NET (line 48) to anything other than HOME_NET - in our case, !$HOME_NET
-** Set DNS_SERVERS (line 51) to a DNS Server - in our case, $HOME_NET
+  * Set HOME_NET (line 45) to the local IP - in our case, 172.16.150.5
+  * Set EXTERNAL_NET (line 48) to anything other than HOME_NET - in our case, !$HOME_NET
+  * Set DNS_SERVERS (line 51) to a DNS Server - in our case, $HOME_NET
