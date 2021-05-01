@@ -12,6 +12,7 @@
 * make sure you have a text editor installed
 * install Snort from www.snort.org -- create an account so you can install the rules that correspond with the version of snort you're installing
 * install npcap from www.nmap.org/npcap
+* extract and move snort rules into the \snort\rules folder
 
 ---
 ## Configuring SNORT
