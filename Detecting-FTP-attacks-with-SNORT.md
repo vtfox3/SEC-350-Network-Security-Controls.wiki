@@ -24,3 +24,4 @@
   * Set _**whitelist**_ and _**blacklist**_ to **white.list** and **black.list** locations (previously **whitelist.rules** and **blacklist.rules**, so rename them)
   * Comment out the unused modules
   * Ensure that the forward slashes are changed to backslashes
+* Test Configuration is working with `snort -i 1 -c [snort.conf location] -T` - in our case `snort -i 1 -c C:\Snort\etc\snort.conf -T`
