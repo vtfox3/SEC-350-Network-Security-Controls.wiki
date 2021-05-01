@@ -21,7 +21,7 @@
   * Set _**HOME_NET**_ (line 45) to the local IP - in our case, _**172.16.150.5**_
   * Set _**EXTERNAL_NET**_ (line 48) to anything other than HOME_NET - in our case, _**!$HOME_NET**_
   * Set _**DNS_SERVERS**_ (line 51) to a DNS Server - in our case, _**$HOME_NET**_
-  * Set _**whitelist**_ and _**blacklist**_ to **white.list** and **black.list** locations (previously **whitelist.rules** and **blacklist.rules**, so rename them)
+  * Set _**whitelist**_ and _**blacklist**_ to **white.list** and **black.list** locations (previously **whitelist.rules** and **blacklist.rules**)
   * Comment out the unused modules
   * Ensure that the forward slashes are changed to backslashes
 * Test Configuration is working with `snort -i 1 -c [snort.conf location] -T` - in our case `snort -i 1 -c C:\Snort\etc\snort.conf -T`
