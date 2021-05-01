@@ -6,5 +6,9 @@
 * Install Web Server IIS on SRV01 using Server Manager
 * Install FTP server using Server Manager 
 * Install FileZilla to use to test that FTP works
+  
+* make sure you have a text editor installed
+* install Snort from www.snort.org -- create an account so you can install the rules
+
 ---
 ## Configuring SNORT
