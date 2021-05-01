@@ -16,7 +16,7 @@
 
 ---
 ## Configuring SNORT
-* Change **whitelist.rules** and **blacklist.rules** to **white.list** and **black.list**, respectively (ensure File name extensions is checked in File Explorer)
+* Change **whitelist.rules** and **blacklist.rules** to **white.list** and **black.list**, respectively (ensure _**File name extensions**_ is checked in File Explorer)
 * Configure the snort.conf in /snort/etc:
   * Set _**HOME_NET**_ (line 45) to the local IP - in our case, _**172.16.150.5**_
   * Set _**EXTERNAL_NET**_ (line 48) to anything other than HOME_NET - in our case, _**!$HOME_NET**_
