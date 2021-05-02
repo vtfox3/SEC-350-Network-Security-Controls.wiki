@@ -36,6 +36,5 @@
 * Start Snort with `snort -i [interface number from previous step] -c [location of snort.conf] -A console`
   * **OPTIONAL**: If you want to have Snort print its detected traffic to a file, you can add ` > [location of file you want to print to]`
     * It will also create the file it's printing to for you
-
-
+* If you see something like the following, then it's working
 ![SnortConsole](https://user-images.githubusercontent.com/31867630/116829447-fd0bdf80-ab71-11eb-8ae3-9cb8d18a6ff9.PNG)
