@@ -38,3 +38,13 @@
     * It will also create the file it's printing to for you
 * If you see something like the following, then it's working
 ![SnortConsole](https://user-images.githubusercontent.com/31867630/116829447-fd0bdf80-ab71-11eb-8ae3-9cb8d18a6ff9.PNG)
+
+---
+## Using Snort
+* Once Snort detects packets you will see one of two things
+  * Either the console will be spammed with packets, or it won't.
+  * If you don't see packets there, it is likely because you chose to output said console into a file
+* Here is what the Snort console looks like when logging packets:
+![SnortConsoleLogging](https://user-images.githubusercontent.com/31867630/116829653-de5a1880-ab72-11eb-96c9-7074a30717f2.PNG)
+* If you chose to write to a file, the console will look unchanged, and the file will look like this:
+![SnortTextLogging](https://user-images.githubusercontent.com/31867630/116829669-00539b00-ab73-11eb-98ff-3833e3191a7c.PNG)
