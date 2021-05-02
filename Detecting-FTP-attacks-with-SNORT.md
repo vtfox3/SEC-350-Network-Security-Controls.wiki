@@ -25,4 +25,10 @@
   * Comment out the unused modules
   * Ensure that the forward slashes are changed to backslashes
 * Test Configuration is working with `snort -i 1 -c [snort.conf location] -T` - in our case `snort -i 1 -c C:\Snort\etc\snort.conf -T`
-  * It's quite easy to have small typos, so if this fails, just view the error, and make sure it isn't a foward slash, etc
+  * It's quite easy to have small typos, so if this fails, just view the error, and make sure it isn't a forward slash, etc
+
+---
+## Starting Snort
+* Check which Snort interface to use by running `snort -W`, which will display a list of available interfaces
+  * Remember the one that doesn't say that it's disabled.  Ensure that it has the correct network adapter.  For us, this was interface 4
+  * If there are more than one that aren't disabled, choose the one that is using the current network adapter
