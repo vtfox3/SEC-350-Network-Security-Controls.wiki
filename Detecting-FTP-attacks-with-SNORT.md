@@ -30,5 +30,9 @@
 ---
 ## Starting Snort
 * Check which Snort interface to use by running `snort -W`, which will display a list of available interfaces
-  * Remember the one that doesn't say that it's disabled.  Ensure that it has the correct network adapter.  For us, this was interface 4
+  * Remember the one that doesn't say that it's disabled.  Ensure that it has the correct network adapter
+    * For us, this was interface 4
   * If there are more than one that aren't disabled, choose the one that is using the current network adapter
+* Start Snort with `snort -i [interface number from previous step] -c [location of snort.conf] -A console`
+  * **OPTIONAL**: If you want to have Snort print its detected traffic to a file, you can add ` > [location of file you want to print to]`
+    * It will also create the file it's printing to for you
